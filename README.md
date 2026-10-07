@@ -81,7 +81,7 @@ Built with plain HTML, CSS, and vanilla JavaScript.
 | **VOID** | Native Qt6 music player with a neon aesthetic — library scanner, categories, live search, reactive visualizer | `C++`, `Qt6`, `QML`, `TagLib` | [View Repo](https://github.com/aminesalhi77/VOID_Player) |
 | **System Whisperer** | Cross-platform desktop system monitor — explains CPU, RAM & disk in plain English | `Rust`, `Tauri`, `JavaScript` | [View Repo](https://github.com/aminesalhi77/system-whisperer) |
 | **BK-Prod** | Real-time production traceability web application — in production at a construction company | `TypeScript`, `React`, `Node.js`, `PostgreSQL` | [View Repo](https://github.com/aminesalhi77/BK-Prod) |
-| **Extranet-similator** | Web application extranet simulator | `PHP`, `JS`, `MySQL` | [View Repo](https://github.com/aminesalhi77/Extranet-similator) |
+| **StudyHub** | Web application extranet simulator | `PHP`, `JS`, `MySQL` | [View Repo](https://github.com/aminesalhi77/StudyHub) |
 | **Portfolio** | Personal portfolio — dark mode, neon, animated space background | `HTML`, `CSS`, `JavaScript` | [View Live](https://aminesalhi77.github.io/Portfolio/) |
 
 ---
