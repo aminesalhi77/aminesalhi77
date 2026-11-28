@@ -15,8 +15,8 @@
 
 ###  [aminesalhi77.github.io/Portfolio](https://aminesalhi77.github.io/Portfolio/)
 
-**My personal portfolio — dark mode, neon accents, animated space background.**
-Built with plain HTML, CSS, and vanilla JavaScript.
+**My personal portfolio -
+Built with plain HTML, CSS, and vanilla JavaScript.**
 
 </div>
 
