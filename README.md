@@ -1,5 +1,5 @@
 # 💫 About Me:
-  
+- 👨🏻‍💻 Currently a research master's student in Intelligent Information Systems at **ISIGK**
 - 🎓 Business Intelligence Student at **ISIGK**
 - 🔭 Working on full-stack web applications and data automation projects
 - 🖥️ Building **cross-platform desktop apps** with Tauri + Rust and **native Qt6 + C++**
