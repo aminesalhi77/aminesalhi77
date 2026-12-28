@@ -20,6 +20,10 @@
   <img src="./assets/fastfetch.svg" alt="Fastfetch CachyOS workstation and development stack card" width="900" />
 </div>
 
+<div align="center">
+  <img src="./assets/terminal-demo.gif" width="900" alt="Animated CachyOS terminal session running fastfetch and a pacman system upgrade" />
+</div>
+
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
 <div align="center">
@@ -88,6 +92,10 @@
 
 <!--END_SECTION:waka-->
 
+<div align="center">
+  <img src="./assets/meme-works-on-my-machine.gif" width="600" alt="Terminal build log: compiling, one error, commit, works on my machine, build passed" />
+</div>
+
 ### Now
 
 <div align="center">
@@ -100,7 +108,6 @@
 
 <div align="center">
   <img src="./assets/stats.svg" alt="GitHub statistics card" width="495" />
-  <img src="./assets/langs.svg" alt="Top programming languages card" width="495" />
 </div>
 
 <div align="center">
@@ -121,6 +128,10 @@
 
 <details>
   <summary>Linux & Dev Setup</summary>
+
+<div align="center">
+  <img src="./assets/meme-linux-penguin.gif" width="600" alt="Terminal humor: I use CachyOS, pacman upgrade with 0 broken packages, and 127.0.0.1" />
+</div>
 
   <ul>
     <li>OS: CachyOS (Arch-based)</li>
@@ -144,3 +155,13 @@ Stack: TypeScript, React, Node.js, PHP, Rust, Tauri, C++, Qt6
 Data/AI: PostgreSQL, MySQL, Python, RAG, Automation
 
 </details>
+
+### Terminal Corner
+
+<div align="center">
+  <img src="./assets/meme-cs-loop.gif" width="600" alt="Terminal joke: a while loop that eats, sleeps, and codes, then a segmentation fault, fixed, and zero warnings" />
+</div>
+
+<div align="center">
+  <img src="./assets/meme-commit-history.gif" width="600" alt="Terminal joke: commits named final, final_final, and final_v2_really_final, then a force push warning" />
+</div>
