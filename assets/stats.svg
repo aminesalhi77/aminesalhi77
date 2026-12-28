@@ -18,7 +18,7 @@
   <line x1="25" y1="48" x2="470" y2="48" stroke="#21262D" stroke-width="1" />
   <polygon points="40.00,70.50 41.49,73.95 45.23,74.30 42.41,76.78 43.23,80.45 40.00,78.53 36.77,80.45 37.59,76.78 34.77,74.30 38.51,73.95" fill="none" stroke="#1793D1" stroke-width="1.2" stroke-linejoin="round" />
   <text x="56" y="80" font-size="13" fill="#E6EDF3">Total stars</text>
-  <text x="300" y="80" font-size="13" fill="#1793D1" font-weight="bold" text-anchor="end">11</text>
+  <text x="300" y="80" font-size="13" fill="#1793D1" font-weight="bold" text-anchor="end">16</text>
   <circle cx="36.5" cy="93.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
   <circle cx="43.5" cy="93.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
   <circle cx="40" cy="102.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
@@ -31,7 +31,7 @@
   <line x1="37.5" y1="117.5" x2="42.5" y2="117.5" stroke="#3FB950" stroke-width="1.2" />
   <line x1="37.5" y1="121" x2="42.5" y2="121" stroke="#3FB950" stroke-width="1.2" />
   <text x="56" y="124" font-size="13" fill="#E6EDF3">Public repositories</text>
-  <text x="300" y="124" font-size="13" fill="#3FB950" font-weight="bold" text-anchor="end">8</text>
+  <text x="300" y="124" font-size="13" fill="#3FB950" font-weight="bold" text-anchor="end">13</text>
   <circle cx="40" cy="139.5" r="2.6" fill="none" stroke="#A855F7" stroke-width="1.3" />
   <path d="M 35.0 147.0 Q 40.0 140.5 45.0 147.0" fill="none" stroke="#A855F7" stroke-width="1.3" />
   <text x="56" y="146" font-size="13" fill="#E6EDF3">Followers</text>
@@ -43,8 +43,8 @@
   <text x="56" y="168" font-size="13" fill="#E6EDF3">Following</text>
   <text x="300" y="168" font-size="13" fill="#8B949E" font-weight="bold" text-anchor="end">3</text>
   <circle cx="390" cy="116" r="42" fill="none" stroke="#30363D" stroke-width="8" />
-  <circle cx="390" cy="116" r="42" fill="none" stroke="#22D3EE" stroke-width="8" pathLength="100" stroke-dasharray="87.5 100" stroke-linecap="round" transform="rotate(-90 390 116)" />
-  <text x="390" y="121" font-size="16" fill="#E6EDF3" font-weight="bold" text-anchor="middle">87.5%</text>
+  <circle cx="390" cy="116" r="42" fill="none" stroke="#22D3EE" stroke-width="8" pathLength="100" stroke-dasharray="92.3 100" stroke-linecap="round" transform="rotate(-90 390 116)" />
+  <text x="390" y="121" font-size="16" fill="#E6EDF3" font-weight="bold" text-anchor="middle">92.3%</text>
   <text x="390" y="135" font-size="10" fill="#8B949E" text-anchor="middle">original</text>
   <text x="390" y="182" font-size="10" fill="#8B949E" text-anchor="middle">Original repository share</text>
   </g>

@@ -51,14 +51,13 @@ GREEN = "#3FB950"
 PURPLE = "#A855F7"
 FONT = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
-# Public repositories are read from the GitHub API. Private repositories cannot be
-# read with the workflow token, so they are rendered as name-only cards.
-PUBLIC_REPOS = ["StudyHub", "Nemsis", "Portfolio", "Deck-of-doom", "black_deck_re", "BlueToolkit"]
-PRIVATE_REPOS = ["VOID_Player", "BK-Prod", "System Whisperer"]
-# Top grid, in display order (public and private mixed).
-TOP_REPOS = ["VOID_Player", "BK-Prod", "StudyHub", "Nemsis", "System Whisperer"]
+# Every repository is public and read from the GitHub API. Names match the API exactly.
+PUBLIC_REPOS = ["vortex", "Nemsis", "VOID_Player", "BK-Prod", "system-whisperer",
+                "StudyHub", "Portfolio", "Deck-of-doom", "black_deck_re", "BlueToolkit", "Momentum"]
+# Top grid, in display order.
+TOP_REPOS = ["VOID_Player", "BK-Prod", "vortex", "Nemsis", "system-whisperer"]
 # Shown in the "See all repositories" section.
-OTHER_REPOS = ["Portfolio", "Deck-of-doom", "black_deck_re", "BlueToolkit"]
+OTHER_REPOS = ["StudyHub", "Portfolio", "Deck-of-doom", "black_deck_re", "BlueToolkit", "Momentum"]
 
 # Stable language-to-palette mapping so the same language is the same colour everywhere.
 LANG_COLOR = {
@@ -387,22 +386,6 @@ def pin_card(repo):
 
 def repo_slug(name):
     return name.lower().replace("_", "-").replace(" ", "-")
-
-
-def private_pin_card(name):
-    """Name-only card for a private repository. No metrics are shown because they cannot be read."""
-    w, h = 400, 130
-    p = [svg_open(w, h, "Private repository card: " + name), frame(w, h), rect(0, 0, 4, h, fill=PURPLE, rx=2)]
-    p.append(icon_repo(27, 22, PURPLE))
-    p.append(text(42, 27, name, 14, CYAN, "bold"))
-    p.append(rect(w - 78, 14, 58, 18, fill=PANEL, stroke=BORDER_SOFT, rx=9))
-    p.append(text(w - 49, 27, "Private", 10, MUTED, anchor="middle"))
-    p.append(line(20, 42, w - 20, 42))
-    p.append(text(20, 62, "Private repository", 12, MUTED))
-    p.append(line(20, 96, w - 20, 96))
-    p.append(text(20, 116, "Source not public", 11, MUTED))
-    p.append("</svg>\n")
-    return "".join(p)
 
 
 # ---------------------------------------------------------------- typing
@@ -932,8 +915,7 @@ def main():
 
     for name in PUBLIC_REPOS:
         write("pin-%s.svg" % repo_slug(name), pin_card(by_name[name.lower()]))
-    for name in PRIVATE_REPOS:
-        write("pin-%s.svg" % repo_slug(name), private_pin_card(name))
+
 
     write("typing.svg", typing_svg())
     write("stats.svg", stats_card(user, repos))

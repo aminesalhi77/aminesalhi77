@@ -56,30 +56,35 @@
 ### Top Repositories
 
 <div align="center">
-  <img src="./assets/pin-void-player.svg" alt="VOID_Player private repository card" />
-  <img src="./assets/pin-bk-prod.svg" alt="BK-Prod private repository card" />
+  <a href="https://github.com/aminesalhi77/VOID_Player"><img src="./assets/pin-void-player.svg" alt="VOID_Player repository pin card" /></a>
+  <a href="https://github.com/aminesalhi77/BK-Prod"><img src="./assets/pin-bk-prod.svg" alt="BK-Prod repository pin card" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/aminesalhi77/StudyHub"><img src="./assets/pin-studyhub.svg" alt="StudyHub repository pin card" /></a>
+  <a href="https://github.com/aminesalhi77/vortex"><img src="./assets/pin-vortex.svg" alt="vortex repository pin card" /></a>
   <a href="https://github.com/aminesalhi77/Nemsis"><img src="./assets/pin-nemsis.svg" alt="Nemsis repository pin card" /></a>
 </div>
 
 <div align="center">
-  <img src="./assets/pin-system-whisperer.svg" alt="System Whisperer private repository card" />
+  <a href="https://github.com/aminesalhi77/system-whisperer"><img src="./assets/pin-system-whisperer.svg" alt="System Whisperer repository pin card" /></a>
 </div>
 
 <details>
   <summary>See all repositories</summary>
 
 <div align="center">
+  <a href="https://github.com/aminesalhi77/StudyHub"><img src="./assets/pin-studyhub.svg" alt="StudyHub repository pin card" /></a>
   <a href="https://github.com/aminesalhi77/Portfolio"><img src="./assets/pin-portfolio.svg" alt="Portfolio repository pin card" /></a>
-  <a href="https://github.com/aminesalhi77/Deck-of-doom"><img src="./assets/pin-deck-of-doom.svg" alt="Deck-of-doom repository pin card" /></a>
 </div>
 
 <div align="center">
+  <a href="https://github.com/aminesalhi77/Deck-of-doom"><img src="./assets/pin-deck-of-doom.svg" alt="Deck-of-doom repository pin card" /></a>
   <a href="https://github.com/aminesalhi77/black_deck_re"><img src="./assets/pin-black-deck-re.svg" alt="black_deck_re repository pin card" /></a>
+</div>
+
+<div align="center">
   <a href="https://github.com/aminesalhi77/BlueToolkit"><img src="./assets/pin-bluetoolkit.svg" alt="BlueToolkit fork pin card" /></a>
+  <a href="https://github.com/aminesalhi77/Momentum"><img src="./assets/pin-momentum.svg" alt="Momentum repository pin card" /></a>
 </div>
 
 </details>
@@ -88,9 +93,9 @@
 
 | Project | Description | Stack | Status |
 |---|---|---|---|
-| VOID_Player | Undisclosed | Undisclosed | Private |
-| System Whisperer | Undisclosed | Undisclosed | Private |
-| BK-Prod | Undisclosed | Undisclosed | Private |
+| VOID_Player | Undisclosed | Undisclosed | Public |
+| System Whisperer | Undisclosed | Undisclosed | Public |
+| BK-Prod | Undisclosed | Undisclosed | Public |
 
 <details>
   <summary>Full Project Archive</summary>
@@ -103,9 +108,9 @@
 | Nemsis | GDScript | Public | Public repository |
 | black_deck_re | C# | Public | Public repository |
 | BlueToolkit | — | Public (fork) | Forked repository |
-| VOID_Player | Undisclosed | Private | Undisclosed |
-| System Whisperer | Undisclosed | Private | Undisclosed |
-| BK-Prod | Undisclosed | Private | Undisclosed |
+| VOID_Player | Undisclosed | Public | Undisclosed |
+| System Whisperer | Undisclosed | Public | Undisclosed |
+| BK-Prod | Undisclosed | Public | Undisclosed |
 
 </details>
 
