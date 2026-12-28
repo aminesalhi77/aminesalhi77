@@ -1,4 +1,5 @@
-# Generates and commits metrics SVG output to assets/metrics.svg on manual dispatch.
+# Generates the optional lowlighter/metrics report to assets/metrics-lowlighter.svg on manual dispatch.
+# Output is deliberately NOT assets/metrics.svg: that file is owned by scripts/generate_cards.py.
 # Requires METRICS_TOKEN: fine-grained PAT with Contents read/write or classic PAT with repo scope.
 # Schedule is disabled by default; uncomment the schedule lines below to enable daily runs.
 name: Generate Metrics SVG
@@ -19,7 +20,7 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          filename: assets/metrics.svg
+          filename: assets/metrics-lowlighter.svg
           base: header, activity, community, repositories
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year

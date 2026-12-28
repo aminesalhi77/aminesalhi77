@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Fastfetch system information for aminesalhi77 on CachyOS" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
   <!-- Arch Linux mark: path data from archlinux/archweb public/static/logos/archlinux-logo-only.svg -->
-  <!-- Unconfirmed fields use escaped placeholder text. -->
   <style>
     .caret { animation: caret 1.1s steps(1) infinite; }
     @keyframes caret { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
@@ -27,8 +26,8 @@
   <text x="220" y="102" font-size="13" fill="#E6EDF3">Shell / Terminal / Editor: <tspan fill="#22D3EE">zsh / kitty / Neovim</tspan></text>
   <text x="220" y="124" font-size="13" fill="#E6EDF3">Stack: <tspan fill="#22D3EE">TypeScript / React / Node.js / PHP / Rust / Tauri / C++ / Qt6</tspan></text>
   <text x="220" y="146" font-size="13" fill="#E6EDF3">Data / AI: <tspan fill="#22D3EE">PostgreSQL / MySQL / Python / RAG / Automation</tspan></text>
-  <text x="220" y="178" font-size="13" fill="#8B949E">Role: &lt;fill in&gt;</text>
-  <text x="220" y="200" font-size="13" fill="#8B949E">Uptime: &lt;fill in&gt;</text>
-  <text x="220" y="222" font-size="13" fill="#8B949E">Status: &lt;fill in&gt;</text>
-  <text x="220" y="244" font-size="13" fill="#8B949E">Joined: &lt;fill in&gt;</text>
+  <text x="220" y="178" font-size="13" fill="#8B949E">Role: <tspan fill="#22D3EE">Full-Stack &amp; Desktop Developer</tspan></text>
+  <text x="220" y="200" font-size="13" fill="#8B949E">Uptime: <tspan fill="#E6EDF3">GitHub member since 2024-02-02</tspan></text>
+  <text x="220" y="222" font-size="13" fill="#8B949E">Status: <tspan fill="#3FB950">Active</tspan></text>
+  <text x="220" y="244" font-size="13" fill="#8B949E">Joined: <tspan fill="#E6EDF3">2024-02-02 (GitHub)</tspan></text>
 </svg>

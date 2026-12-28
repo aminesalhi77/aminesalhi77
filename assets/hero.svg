@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Arch Linux terminal hero: aminesalhi77 on CachyOS with Hyprland" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
   <!-- Arch Linux mark: path data from archlinux/archweb public/static/logos/archlinux-logo-only.svg -->
-  <!-- CPU/RAM values are placeholders. TODO: confirm live values or keep placeholders. -->
   <style>
     .cursor { animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
@@ -56,10 +55,10 @@
   </text>
   <g>
     <rect x="230" y="226" width="130" height="24" rx="12" fill="#161B22" stroke="#30363D" />
-    <text x="295" y="242" font-size="12" fill="#8B949E" text-anchor="middle">CPU --%</text>
+    <text x="295" y="242" font-size="12" fill="#8B949E" text-anchor="middle">CachyOS · Arch</text>
   </g>
   <g>
     <rect x="370" y="226" width="130" height="24" rx="12" fill="#161B22" stroke="#30363D" />
-    <text x="435" y="242" font-size="12" fill="#8B949E" text-anchor="middle">RAM --G</text>
+    <text x="435" y="242" font-size="12" fill="#8B949E" text-anchor="middle">Hyprland · Wayland</text>
   </g>
 </svg>
