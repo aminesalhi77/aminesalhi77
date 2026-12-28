@@ -100,7 +100,7 @@
     <clipPath id="k2"><rect class="cl2" x="247.5" y="0" width="405" height="84" /></clipPath>
     <clipPath id="k3"><rect class="cl3" x="283.5" y="0" width="333" height="84" /></clipPath>
   </defs>
-  <text class="ln" x="243" y="26" font-size="15" fill="#22D3EE" textLength="414" lengthAdjust="spacing" clip-path="url(#k0)">CachyOS + KDE Plasma + fish + Konsole + Neovim</text>
+  <text class="ln" x="243" y="26" font-size="15" fill="#22D3EE" textLength="414" lengthAdjust="spacing" clip-path="url(#k0)">CachyOS + KDE Plasma + fish + Konsole + Cursor</text>
   <g class="w0"><g class="m0"><rect class="blk" x="243" y="14" width="9" height="15" fill="#22D3EE" /></g></g>
   <text class="ln" x="297" y="41" font-size="15" fill="#E6EDF3" textLength="306" lengthAdjust="spacing" clip-path="url(#k1)">Full-Stack Web &amp; Desktop Developer</text>
   <g class="w1"><g class="m1"><rect class="blk" x="297" y="29" width="9" height="15" fill="#22D3EE" /></g></g>

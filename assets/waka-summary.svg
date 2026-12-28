@@ -56,7 +56,7 @@
   <rect x="424.0" y="160" width="98.0" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
   <circle cx="435.0" cy="171" r="4" fill="#22D3EE" />
   <text x="444.0" y="175" font-size="11" fill="#E6EDF3">JavaScript</text>
-  <text x="25" y="204" font-size="12" fill="#8B949E">Environment: CachyOS (Arch-based) · KDE Plasma · fish · Konsole · Neovim</text>
+  <text x="25" y="204" font-size="12" fill="#8B949E">Environment: CachyOS (Arch-based) · KDE Plasma · fish · Konsole · Cursor</text>
   </g>
   </g>
 </svg>
