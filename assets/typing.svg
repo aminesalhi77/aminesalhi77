@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="Terminal typing profile introduction" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <rect x="0" y="0" width="900" height="84" rx="8" fill="#0D1117" stroke="#21262D" />
+  <style>
+    .l1 { animation: reveal1 14s linear infinite; }
+    @keyframes reveal1 { 0%, 3.57% { opacity: 0; } 16.43%, 100% { opacity: 1; } }
+    .l2 { animation: reveal2 14s linear infinite; }
+    @keyframes reveal2 { 0%, 21.43% { opacity: 0; } 34.29%, 100% { opacity: 1; } }
+    .l3 { animation: reveal3 14s linear infinite; }
+    @keyframes reveal3 { 0%, 39.29% { opacity: 0; } 52.14%, 100% { opacity: 1; } }
+    .l4 { animation: reveal4 14s linear infinite; }
+    @keyframes reveal4 { 0%, 57.14% { opacity: 0; } 70.00%, 100% { opacity: 1; } }
+  </style>
+  <text x="450" y="26" font-size="15" fill="#22D3EE" text-anchor="middle" class="l1">CachyOS + Hyprland + zsh + kitty + Neovim</text>
+  <text x="450" y="41" font-size="15" fill="#22D3EE" text-anchor="middle" class="l2">Full-Stack Web &amp; Desktop Developer</text>
+  <text x="450" y="56" font-size="15" fill="#22D3EE" text-anchor="middle" class="l3">Rust + Tauri | C++ + Qt6 | React + TypeScript</text>
+  <text x="450" y="71" font-size="15" fill="#22D3EE" text-anchor="middle" class="l4">Data &amp; AI — PostgreSQL · Python · RAG</text>
+</svg>

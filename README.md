@@ -1,16 +1,16 @@
 <div align="center">
   <img src="./assets/hero.svg" alt="Arch Linux terminal hero for aminesalhi77" width="900" />
-  <img src="https://readme-typing-svg.demolab.com/?lines=CachyOS+%28Arch-based%29;Hyprland+%28Wayland%29;TypeScript+%2F+React+%2F+Node.js;Rust+%2F+Tauri&font=Fira+Code&center=true&width=440&height=45&color=22D3EE&vCenter=true&pause=1000&size=22" alt="Terminal typing profile introduction" />
+  <img src="./assets/typing.svg" alt="Terminal typing profile introduction" width="900" />
   <img src="https://komarev.com/ghpvc/?username=aminesalhi77&color=22D3EE&style=flat-square&labelColor=161B22&label=Profile+views" alt="GitHub profile views badge" />
 </div>
 
 <div align="center">
-  <!-- TODO: confirm portfolio URL -->
-  <span>Portfolio: &lt;fill in&gt;</span>
-  <a href="mailto:salhiamine870@gmail.com">Email</a>
-  <a href="https://www.linkedin.com/in/mohamed-amine-salhi-937698302">LinkedIn</a>
-  <a href="https://www.instagram.com/mohameed_aminee22">Instagram</a>
-  <a href="https://www.facebook.com/share/1LpuTzDEmq/">Facebook</a>
+  <!-- TODO: confirm portfolio URL; href left as placeholder -->
+  <a href="TODO"><img src="https://img.shields.io/badge/Portfolio-%3Cfill%20in%3E-161B22?style=for-the-badge&logo=firefox&logoColor=22D3EE&labelColor=0D1117" alt="Portfolio" /></a>
+  <a href="mailto:salhiamine870@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0D1117" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohamed-amine-salhi-937698302"><img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=1793D1&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/mohameed_aminee22"><img src="https://img.shields.io/badge/Instagram-Follow-161B22?style=for-the-badge&logo=instagram&logoColor=A855F7&labelColor=0D1117" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/share/1LpuTzDEmq/"><img src="https://img.shields.io/badge/Facebook-Connect-161B22?style=for-the-badge&logo=facebook&logoColor=1793D1&labelColor=0D1117" alt="Facebook" /></a>
 </div>
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
@@ -22,6 +22,8 @@
 <img src="./assets/prompt-skills.svg" alt="Terminal prompt for cat ~/skills.conf" width="900" />
 
 <img src="./assets/btop-skills.svg" alt="Illustrative btop skills load and sparklines" width="900" />
+
+### ~/dev
 
 ```text
 ~/dev
@@ -52,25 +54,25 @@
 
 <div align="center">
   <a href="https://github.com/aminesalhi77/Portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=Portfolio&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="Portfolio repository pin card" />
+    <img src="./assets/pin-portfolio.svg" alt="Portfolio repository pin card" />
   </a>
   <a href="https://github.com/aminesalhi77/StudyHub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=StudyHub&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="StudyHub repository pin card" />
+    <img src="./assets/pin-studyhub.svg" alt="StudyHub repository pin card" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/aminesalhi77/Deck-of-doom">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=Deck-of-doom&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="Deck-of-doom repository pin card" />
+    <img src="./assets/pin-deck-of-doom.svg" alt="Deck-of-doom repository pin card" />
   </a>
   <a href="https://github.com/aminesalhi77/Nemsis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=Nemsis&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="Nemsis repository pin card" />
+    <img src="./assets/pin-nemsis.svg" alt="Nemsis repository pin card" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://github.com/aminesalhi77/black_deck_re">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=black_deck_re&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="black_deck_re repository pin card" />
+    <img src="./assets/pin-black-deck-re.svg" alt="black_deck_re repository pin card" />
   </a>
 </div>
 
@@ -116,8 +118,8 @@
 ### GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aminesalhi77&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="GitHub statistics card" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminesalhi77&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D&layout=compact" alt="Top programming languages card" />
+  <img src="./assets/stats.svg" alt="GitHub statistics card" width="495" />
+  <img src="./assets/langs.svg" alt="Top programming languages card" width="495" />
   <img src="./assets/metrics.svg" alt="GitHub metrics SVG" width="900" />
 </div>
 
@@ -127,10 +129,10 @@
 </div>
 
 <div align="center">
-  <!-- github-profile-trophy does not support custom colors; darkhub is the closest GitHub dark theme. -->
-  <img src="https://github-profile-trophy.vercel.app/?username=aminesalhi77&theme=darkhub&no-frame=true&no-background=true" alt="GitHub profile trophy cards" />
+  <img src="./assets/trophies.svg" alt="GitHub profile trophy cards" width="900" />
 </div>
 
+<!-- Setup: run snake.yml once manually (Actions -> Generate Contribution Snake -> Run workflow) to create the output branch that serves these SVGs. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aminesalhi77/aminesalhi77/output/dist/snake.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminesalhi77/aminesalhi77/output/dist/snake-light.svg" />

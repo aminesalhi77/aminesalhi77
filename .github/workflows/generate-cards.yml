@@ -1,0 +1,43 @@
+# Regenerates the self-hosted profile SVGs (pin cards, typing, stats, langs,
+# trophies, metrics) from the GitHub API and commits the updated assets/*.svg.
+# Replaces the broken github-readme-stats / github-profile-trophy / readme-typing-svg
+# third-party cards with static files rendered from this repository.
+name: Generate Profile Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-cards:
+    name: Generate and commit profile SVGs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate SVGs from the GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_cards.py
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          if git diff --cached --quiet; then
+            echo "No SVG changes to commit."
+          else
+            git commit -m "chore: regenerate profile SVGs"
+            git push
+          fi

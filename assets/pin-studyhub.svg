@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" width="400" height="130" role="img" aria-label="Repository pin card: StudyHub" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <rect x="0" y="0" width="400" height="130" rx="8" fill="#0D1117" stroke="#21262D" />
+  <rect x="0" y="0" width="4" height="130" rx="2" fill="#1793D1" />
+  <text x="20" y="30" font-size="14" font-weight="bold" fill="#22D3EE">StudyHub</text>
+  <rect x="332" y="16" width="52" height="18" rx="9" fill="#161B22" stroke="#30363D" />
+  <text x="358" y="29" font-size="10" fill="#8B949E" text-anchor="middle">Public</text>
+  <text x="20" y="56" font-size="12" fill="#E6EDF3">&lt;fill in&gt;</text>
+  <circle cx="24" cy="110" r="5" fill="#22D3EE" />
+  <text x="34" y="114" font-size="12" fill="#8B949E">PHP</text>
+  <path d="M 150 104 l 3 6 l 7 1 l -5 5 l 1 7 l -6 -3 l -6 3 l 1 -7 l -5 -5 l 7 -1 z" fill="#1793D1" />
+  <text x="162" y="114" font-size="12" fill="#8B949E">2</text>
+  <path d="M 220 110 v -6 M 220 102 v 6 M 216 110 h 8" stroke="#1793D1" stroke-width="1.6" fill="none" />
+  <circle cx="220" cy="110" r="2.4" fill="#1793D1" />
+  <circle cx="220" cy="102" r="2.4" fill="#1793D1" />
+  <text x="232" y="114" font-size="12" fill="#8B949E">0</text>
+</svg>

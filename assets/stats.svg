@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="GitHub statistics card for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <rect x="0" y="0" width="495" height="195" rx="8" fill="#0D1117" stroke="#21262D" />
+  <text x="25" y="35" font-size="16" font-weight="bold" fill="#22D3EE">GitHub Stats</text>
+  <line x1="25" y1="48" x2="470" y2="48" stroke="#21262D" />
+  <circle cx="32" cy="74" r="4" fill="#1793D1" />
+  <text x="46" y="78" font-size="13" fill="#E6EDF3">Total Stars</text>
+  <text x="470" y="78" font-size="13" font-weight="bold" fill="#1793D1" text-anchor="end">11</text>
+  <circle cx="32" cy="98" r="4" fill="#22D3EE" />
+  <text x="46" y="102" font-size="13" fill="#E6EDF3">Total Forks</text>
+  <text x="470" y="102" font-size="13" font-weight="bold" fill="#22D3EE" text-anchor="end">0</text>
+  <circle cx="32" cy="122" r="4" fill="#3FB950" />
+  <text x="46" y="126" font-size="13" fill="#E6EDF3">Public Repos</text>
+  <text x="470" y="126" font-size="13" font-weight="bold" fill="#3FB950" text-anchor="end">8</text>
+  <circle cx="32" cy="146" r="4" fill="#A855F7" />
+  <text x="46" y="150" font-size="13" fill="#E6EDF3">Followers</text>
+  <text x="470" y="150" font-size="13" font-weight="bold" fill="#A855F7" text-anchor="end">5</text>
+  <circle cx="32" cy="170" r="4" fill="#8B949E" />
+  <text x="46" y="174" font-size="13" fill="#E6EDF3">Following</text>
+  <text x="470" y="174" font-size="13" font-weight="bold" fill="#8B949E" text-anchor="end">3</text>
+</svg>
