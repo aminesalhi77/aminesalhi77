@@ -1,9 +1,10 @@
-# Regenerates the self-hosted profile SVGs (pin cards, typing, stats, langs,
-# trophies, streak, now, matrix band) from the GitHub API, then generates the animated
-# GIFs (typing demo, matrix rain, language bars, contribution snake) with Pillow.
-# Commits the updated assets/*.svg and assets/*.gif.
-# Replaces the broken github-readme-stats / github-profile-trophy / readme-typing-svg
-# third-party cards with static files rendered from this repository.
+# Regenerates the self-hosted profile SVG cards (pin cards, stats, trophies, streak,
+# now, matrix band, contribution snake, waka summary) from the GitHub API and commits
+# the updated assets/*.svg. Runs daily and on manual dispatch.
+#
+# This workflow never runs the GIF generator and never stages assets/*.gif. The GIFs
+# are produced only by the manual "Generate GIFs" workflow (generate-gifs.yml), so the
+# daily job does not add binary history.
 name: Generate Profile Cards
 
 on:
@@ -32,20 +33,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_cards.py
 
-      - name: Install Pillow for GIF generation
-        run: python3 -m pip install --quiet --upgrade pillow
-
-      - name: Generate animated GIFs
-        run: python3 scripts/generate_gifs.py
-
-      - name: Commit updated SVGs and GIFs
+      - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/*.svg assets/*.gif
+          git add assets/*.svg
           if git diff --cached --quiet; then
-            echo "No SVG or GIF changes to commit."
+            echo "No SVG changes to commit."
           else
-            git commit -m "chore: regenerate profile SVGs and GIFs"
+            git commit -m "chore: regenerate profile SVGs"
             git push
           fi

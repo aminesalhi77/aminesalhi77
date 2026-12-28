@@ -1,15 +1,28 @@
+#!/usr/bin/env python3
 """Generate the animated GIFs in assets/ with Pillow.
 
-Outputs (all looping, GIF89a, palette-limited):
-  assets/typing-demo.gif       typing animation with blinking caret
-  assets/matrix-rain.gif       falling ASCII columns (seamless loop)
-  assets/progress-bars.gif     language bars growing from 0 (data from assets/langs.svg)
-  assets/contribution-snake.gif  snake moving through the calendar cells
-                               (data from assets/contribution-snake.svg)
+Outputs (looping GIF89a, palette-limited, ASCII text only, no emoji):
+  assets/typing-demo.gif               typing banner with blinking caret (900x200)
+  assets/matrix-rain.gif               falling ASCII columns, seamless loop (900x120)
+  assets/progress-bars.gif             language bars from live GitHub data (900x300)
+  assets/contribution-snake.gif        snake through the calendar cells (900x220)
+  assets/terminal-demo.gif             fastfetch and pacman session (900x220)
+  assets/meme-works-on-my-machine.gif  build log joke (600x180)
+  assets/meme-linux-penguin.gif        CachyOS terminal humor (600x180)
+  assets/meme-cs-loop.gif              loop and segmentation fault joke (600x180)
+  assets/meme-commit-history.gif       git humor (600x180)
 
-Run after scripts/generate_cards.py so the data-driven GIFs match the current SVGs.
-Requires Pillow. Uses DejaVu Sans Mono when present, otherwise Pillow's default font.
+Data sources:
+  progress-bars.gif reads live data through scripts/generate_cards.py (fetch_profile and
+  language_counts), the same non-fork language counts the former Top Languages card used.
+  It uses GITHUB_TOKEN or GH_TOKEN when set. contribution-snake.gif reads
+  assets/contribution-snake.svg, so run scripts/generate_cards.py first when that data changes.
+
+Usage:
+  python3 scripts/generate_gifs.py                 # all GIFs
+  python3 scripts/generate_gifs.py terminal-demo   # one GIF by name
 """
+import importlib.util
 import os
 import random
 import re
@@ -17,9 +30,11 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
 ASSETS = os.path.join(ROOT, "assets")
 MAX_BYTES = 3 * 1024 * 1024
+SMALL_MAX_BYTES = 2 * 1024 * 1024
 
 # Locked palette.
 BG = (13, 17, 23)        # #0D1117
@@ -56,19 +71,19 @@ def mix(fg, bg, alpha):
 
 
 def quantize_sequence(frames, colors=128):
-    """Build one shared palette from a few frames, then map every frame to it (no dithering)."""
-    samples = [frames[0], frames[len(frames) // 2], frames[-1]]
-    w = samples[0].width
-    strip = Image.new("RGB", (w, sum(s.height for s in samples)))
+    """Build one shared palette from sampled frames, then map every frame to it (no dithering)."""
+    count = min(8, len(frames))
+    picks = [frames[round(i * (len(frames) - 1) / max(1, count - 1))] for i in range(count)]
+    strip = Image.new("RGB", (picks[0].width, sum(p.height for p in picks)))
     y = 0
-    for s in samples:
-        strip.paste(s, (0, y))
-        y += s.height
+    for p in picks:
+        strip.paste(p, (0, y))
+        y += p.height
     palette_img = strip.quantize(colors=colors, method=Image.Quantize.MEDIANCUT)
     return [f.quantize(palette=palette_img, dither=Image.Dither.NONE) for f in frames]
 
 
-def save_gif(name, frames, durations):
+def save_gif(name, frames, durations, limit=MAX_BYTES):
     path = os.path.join(ASSETS, name)
     frames = quantize_sequence(frames)
     frames[0].save(
@@ -80,12 +95,13 @@ def save_gif(name, frames, durations):
         disposal=2,
     )
     size = os.path.getsize(path)
-    if size > MAX_BYTES:
-        raise SystemExit("%s is %d bytes, over the 3 MB limit" % (name, size))
+    if size > limit:
+        raise SystemExit("%s is %d bytes, over the %d byte limit" % (name, size, limit))
     with Image.open(path) as im:
         n = getattr(im, "n_frames", 1)
-        header = open(path, "rb").read(6)
-    print("%s: %d bytes, %d frames, header %s" % (name, size, n, header.decode("ascii")))
+    with open(path, "rb") as fh:
+        header = fh.read(6).decode("ascii")
+    print("%s: %d bytes, %d frames, header %s, loop 0" % (name, size, n, header))
 
 
 # ---------------------------------------------------------------- typing-demo
@@ -128,8 +144,7 @@ def typing_demo():
         for li, (text, colour) in enumerate(TYPING_LINES):
             y = top + li * line_h
             d.text((40, y), lines[li], font=font, fill=colour)
-        blink_on = (idx // 6) % 2 == 0
-        if blink_on:
+        if (idx // 6) % 2 == 0:
             text = TYPING_LINES[cl][0][:cc]
             cx = 40 + (font.getlength(text) if text else 0)
             cy = top + cl * line_h
@@ -150,7 +165,7 @@ def matrix_rain():
     frames_n = 60  # 60 frames at 80 ms = 4.8 s, loops seamlessly
     rnd = random.Random(7)
     columns = []
-    for c in range(cols):
+    for _ in range(cols):
         length = rnd.randint(5, 12)
         offset = rnd.random()  # phase in [0, 1)
         colour = CYAN if rnd.random() < 0.6 else GREEN
@@ -169,10 +184,7 @@ def matrix_rain():
                 if r < 0 or r >= rows:
                     continue
                 alpha = 1.0 - k / length
-                if k == 0:
-                    shade = colour
-                else:
-                    shade = mix(colour, BG, 0.25 + 0.6 * alpha)
+                shade = colour if k == 0 else mix(colour, BG, 0.25 + 0.6 * alpha)
                 ch = chars[(c * 31 + r * 17 + tick * 7) % len(chars)]
                 d.text((c * cell + 3, r * cell + 1), ch, font=font, fill=shade)
         frames.append(img)
@@ -180,16 +192,27 @@ def matrix_rain():
 
 
 # ------------------------------------------------------------- progress-bars
+def load_cards():
+    spec = importlib.util.spec_from_file_location(
+        "generate_cards", os.path.join(HERE, "generate_cards.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def read_languages():
-    path = os.path.join(ASSETS, "langs.svg")
-    svg = open(path, encoding="utf-8").read()
-    pairs = re.findall(r'<text[^>]*>([A-Za-z#+\s.]+)</text>\s*', svg)
-    pct = re.findall(r'<text[^>]*>([0-9.]+%)</text>', svg)
-    names = [p for p in pairs if p not in ("Top Languages", "non-fork repositories")]
-    langs = list(zip(names, pct))
-    if not langs:
-        raise SystemExit("no language rows found in assets/langs.svg")
-    return langs[:6]
+    """Live top languages: the same non-fork counts the former Top Languages card showed."""
+    cards = load_cards()
+    try:
+        _user, repos, _by_name = cards.fetch_profile()
+    except cards.DataError as exc:
+        raise SystemExit("live language data unavailable: %s" % exc)
+    counts = cards.language_counts(repos)
+    total = sum(counts.values()) or 1
+    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:6]
+    if not ranked:
+        raise SystemExit("no language data returned by the GitHub API")
+    return [(name, "%.1f%%" % (count / total * 100)) for name, count in ranked]
 
 
 def progress_bars():
@@ -217,7 +240,8 @@ def progress_bars():
             d.text((25, y), name, font=font, fill=TEXT)
             d.rounded_rectangle((bar_x, y + 4, bar_x + bar_max, y + 16), radius=6, fill=GRID)
             if width > 0:
-                d.rounded_rectangle((bar_x, y + 4, bar_x + width, y + 16), radius=6, fill=colours[i % len(colours)])
+                d.rounded_rectangle((bar_x, y + 4, bar_x + width, y + 16), radius=6,
+                                    fill=colours[i % len(colours)])
             if ease > 0.99:
                 d.text((bar_x + bar_max + 12, y), pct_s, font=font, fill=MUTED)
         frames.append(img)
@@ -309,14 +333,237 @@ def contribution_snake():
     save_gif("contribution-snake.gif", frames, [80] * frames_n)
 
 
-def main():
+# ------------------------------------------------------ terminal renderer
+TERM_TOP = 40
+LINE_H = 20
+
+
+class Term:
+    """Scripted terminal window. Each call appends frames; segments are (text, colour) pairs."""
+
+    def __init__(self, width, height, title, font_size=15, overlay=None):
+        self.W = width
+        self.H = height
+        self.title = title
+        self.font = load_font(font_size)
+        self.title_font = load_font(13)
+        self.overlay = overlay
+        self.lines = []
+        self.cur = None
+        self.frames = []
+        self.durs = []
+        self.max_rows = (height - TERM_TOP - 8) // LINE_H
+        self.char_w = self.font.getlength("M")
+
+    def _commit(self):
+        if self.cur is not None:
+            self.lines.append(self.cur)
+            self.cur = None
+
+    def snap(self, ms=60, caret=True):
+        idx = len(self.frames)
+        img = Image.new("RGB", (self.W, self.H), BG)
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle((0, 0, self.W - 1, self.H - 1), radius=8, fill=BG, outline=GRID)
+        d.rectangle((1, 1, self.W - 2, 30), fill=PANEL)
+        for k, col in enumerate([(70, 70, 78), (70, 70, 78), GREEN]):
+            d.ellipse((12 + k * 18, 9, 22 + k * 18, 19), fill=col)
+        tw = self.title_font.getlength(self.title)
+        d.text(((self.W - tw) / 2, 8), self.title, font=self.title_font, fill=MUTED)
+        rows = self.lines + ([self.cur] if self.cur is not None else [])
+        rows = rows[-self.max_rows:]
+        y = TERM_TOP
+        for ri, segs in enumerate(rows):
+            x = 18
+            for text, colour in segs:
+                d.text((x, y), text, font=self.font, fill=colour)
+                x += self.font.getlength(text)
+            if caret and self.cur is not None and ri == len(rows) - 1 and (idx // 4) % 2 == 0:
+                d.rectangle((x + 2, y + 1, x + self.char_w, y + LINE_H - 3), fill=CYAN)
+            y += LINE_H
+        if self.overlay:
+            self.overlay(d, idx)
+        self.frames.append(img)
+        self.durs.append(ms)
+
+    def start(self, segs):
+        self._commit()
+        self.cur = [[text, colour] for text, colour in segs]
+
+    def type(self, text, colour, ms=55):
+        if self.cur is None:
+            self.cur = []
+        for ch in text:
+            if self.cur and self.cur[-1][1] == colour:
+                self.cur[-1][0] += ch
+            else:
+                self.cur.append([ch, colour])
+            self.snap(ms)
+
+    def out(self, segs, ms=350):
+        self._commit()
+        if isinstance(segs, str):
+            segs = [(segs, TEXT)]
+        self.lines.append([[text, colour] for text, colour in segs])
+        self.snap(ms)
+
+    def wait(self, ms):
+        self.snap(ms)
+
+    def bar(self, label, colour, steps, width=20, ms=110):
+        self._commit()
+        for pct in steps:
+            n = round(width * pct / 100)
+            self.cur = [["%s [%s%s] %3d%%" % (label, "#" * n, "-" * (width - n), pct), colour]]
+            self.snap(ms, caret=False)
+        self.lines.append(self.cur)
+        self.cur = None
+
+    def blink(self, text, on_colour, off_colour, times, ms=160):
+        self._commit()
+        for k in range(times):
+            self.cur = [[text, on_colour if k % 2 == 0 else off_colour]]
+            self.snap(ms, caret=False)
+        self.cur = [[text, on_colour]]
+        self._commit()
+        self.snap(ms, caret=False)
+
+    def clear(self, ms=500):
+        self.lines = []
+        self.cur = None
+        self.snap(ms, caret=False)
+
+
+# ---------------------------------------------------------- terminal-demo
+def terminal_demo():
+    t = Term(900, 220, "amine@cachyos: ~")
+    prompt = [("amine@cachyos ~ ", CYAN), ("$ ", GREEN)]
+    t.start(prompt)
+    t.type("fastfetch", TEXT, 70)
+    t.wait(300)
+    info = [
+        ("OS: ", "CachyOS (Arch-based)"),
+        ("DE: ", "KDE Plasma"),
+        ("Shell: ", "fish"),
+        ("Terminal: ", "Konsole"),
+        ("Editor: ", "Cursor"),
+    ]
+    for key, value in info:
+        t.out([(key, MUTED), (value, CYAN)], ms=260)
+    t.start(prompt)
+    t.type("pacman -Syu", TEXT, 60)
+    t.wait(200)
+    t.out([(":: Starting full system upgrade...", CYAN)], ms=400)
+    t.bar("upgrading linux-cachyos", TEXT, list(range(0, 101, 5)), ms=110)
+    t.out([(":: system upgraded", GREEN)], ms=500)
+    t.start(prompt)
+    t.wait(1800)
+    t.clear(ms=600)
+    save_gif("terminal-demo.gif", t.frames, t.durs, SMALL_MAX_BYTES)
+
+
+# ------------------------------------------------------------------- memes
+def meme_works_on_my_machine():
+    t = Term(600, 180, "build")
+    prompt = [("~/app ", CYAN), ("$ ", GREEN)]
+    t.start(prompt)
+    t.type("make build", TEXT, 60)
+    t.wait(200)
+    t.bar("Compiling", TEXT, list(range(0, 100, 3)) + [99], ms=70)
+    t.wait(1000)
+    t.out([("1 error", PURPLE)], ms=600)
+    t.start(prompt)
+    t.type('git commit -m "fix"', TEXT, 50)
+    t.wait(200)
+    t.out([("[main] fix", MUTED)], ms=400)
+    t.out([("Works on my machine.", TEXT)], ms=1300)
+    t.out([("Build passed.", GREEN)], ms=1800)
+    t.clear(ms=500)
+    save_gif("meme-works-on-my-machine.gif", t.frames, t.durs, SMALL_MAX_BYTES)
+
+
+def meme_linux_penguin():
+    W = 600
+
+    def status_dot(d, idx):
+        on = (idx // 8) % 2 == 0
+        d.ellipse((W - 26, 11, W - 14, 23), fill=GREEN if on else GRID)
+
+    t = Term(W, 180, "~", overlay=status_dot)
+    prompt = [("~ ", CYAN), ("$ ", GREEN)]
+    t.start(prompt)
+    t.type("I use CachyOS", CYAN, 60)
+    t.wait(800)
+    t.start(prompt)
+    t.type("pacman -Syu", TEXT, 60)
+    t.wait(200)
+    t.out([("0 broken packages", GREEN)], ms=900)
+    t.start(prompt)
+    t.type("There is no place like 127.0.0.1", MUTED, 45)
+    t.wait(2200)
+    t.clear(ms=500)
+    save_gif("meme-linux-penguin.gif", t.frames, t.durs, SMALL_MAX_BYTES)
+
+
+def meme_cs_loop():
+    t = Term(600, 180, "main.c")
+    prompt = [("$ ", GREEN)]
+    t.start(prompt)
+    t.type("while (alive) { eat(); sleep(); code(); }", TEXT, 35)
+    t.wait(500)
+    for _ in range(2):
+        for fn in ["eat()", "sleep()", "code()"]:
+            t.out([(fn + " ... ", MUTED), ("ok", GREEN)], ms=180)
+    t.out([("Segmentation fault", PURPLE)], ms=900)
+    t.start(prompt)
+    t.type("fixed", CYAN, 90)
+    t.wait(300)
+    t.out([("0 warnings, 0 errors", GREEN)], ms=2200)
+    t.clear(ms=500)
+    save_gif("meme-cs-loop.gif", t.frames, t.durs, SMALL_MAX_BYTES)
+
+
+def meme_commit_history():
+    t = Term(600, 180, "git log")
+    prompt = [("~/app ", CYAN), ("$ ", GREEN)]
+    for msg in ["final", "final_final", "final_v2_really_final"]:
+        t.start(prompt)
+        t.type('git commit -m "%s"' % msg, TEXT, 45)
+        t.wait(200)
+        t.out([("[main] %s" % msg, MUTED)], ms=700)
+    t.start(prompt)
+    t.type("git push --force", TEXT, 60)
+    t.wait(300)
+    t.blink("warning: force push overwrites remote history", PURPLE, BG, times=8, ms=160)
+    t.wait(1800)
+    t.clear(ms=500)
+    save_gif("meme-commit-history.gif", t.frames, t.durs, SMALL_MAX_BYTES)
+
+
+GENERATORS = {
+    "typing-demo": typing_demo,
+    "matrix-rain": matrix_rain,
+    "progress-bars": progress_bars,
+    "contribution-snake": contribution_snake,
+    "terminal-demo": terminal_demo,
+    "meme-works-on-my-machine": meme_works_on_my_machine,
+    "meme-linux-penguin": meme_linux_penguin,
+    "meme-cs-loop": meme_cs_loop,
+    "meme-commit-history": meme_commit_history,
+}
+
+
+def main(argv):
     if not os.path.isdir(ASSETS):
         raise SystemExit("assets/ not found")
-    typing_demo()
-    matrix_rain()
-    progress_bars()
-    contribution_snake()
+    names = [a[:-4] if a.endswith(".gif") else a for a in argv] or list(GENERATORS)
+    unknown = [n for n in names if n not in GENERATORS]
+    if unknown:
+        raise SystemExit("unknown GIF name(s): %s" % ", ".join(unknown))
+    for name in names:
+        GENERATORS[name]()
+    return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

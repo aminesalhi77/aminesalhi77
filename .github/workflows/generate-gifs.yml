@@ -1,0 +1,45 @@
+# Generates the animated GIFs in assets/ with Pillow. Manual trigger only: there is no
+# schedule, so GIF binaries are added to git only when someone runs this workflow.
+# The progress-bars GIF reads live language data with GITHUB_TOKEN; the contribution
+# snake GIF reads assets/contribution-snake.svg, so run "Generate Profile Cards" first
+# if that calendar data should be refreshed.
+name: Generate GIFs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-gifs:
+    name: Generate and commit animated GIFs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet --upgrade pillow
+
+      - name: Generate animated GIFs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_gifs.py
+
+      - name: Commit updated GIFs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/*.gif
+          if git diff --cached --quiet; then
+            echo "No GIF changes to commit."
+          else
+            git commit -m "chore: regenerate animated GIFs"
+            git push
+          fi

@@ -3,8 +3,8 @@
 
 Outputs (assets/):
     pin-portfolio.svg, pin-studyhub.svg, pin-deck-of-doom.svg,
-    pin-nemsis.svg, pin-black-deck-re.svg, typing.svg, stats.svg,
-    langs.svg, trophies.svg, waka-summary.svg, contribution-snake.svg,
+    pin-nemsis.svg, pin-black-deck-re.svg, stats.svg,
+    trophies.svg, waka-summary.svg, contribution-snake.svg,
     streak.svg, now.svg, matrix-rain.svg
 
 Rules enforced by this script:
@@ -66,13 +66,6 @@ LANG_COLOR = {
 }
 RANK_COLORS = [BLUE, CYAN, GREEN, PURPLE, MUTED]
 
-TYPING_LINES = [
-    "CachyOS + KDE Plasma + fish + Konsole + Cursor",
-    "Full-Stack Web & Desktop Developer",
-    "Rust + Tauri | C++ + Qt6 | React + TypeScript",
-    "Data & AI \u2014 PostgreSQL \u00b7 Python \u00b7 RAG",
-]
-
 REDUCED = "    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }\n"
 ENTER_CSS = (
     "    .enter { animation: enter 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }\n"
@@ -82,8 +75,8 @@ FRAME_RULE = (
     "    .frame { animation: frame-glow 6s ease-in-out infinite; }\n"
     "    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }\n"
 )
-FRAME_FILES = {"stats.svg", "langs.svg", "trophies.svg", "waka-summary.svg", "streak.svg", "now.svg"}
-STAGGER_FILES = {"stats.svg", "langs.svg", "trophies.svg", "waka-summary.svg", "streak.svg", "now.svg"}
+FRAME_FILES = {"stats.svg", "trophies.svg", "waka-summary.svg", "streak.svg", "now.svg"}
+STAGGER_FILES = {"stats.svg", "trophies.svg", "waka-summary.svg", "streak.svg", "now.svg"}
 RISE_CSS = (
     "    .rise { animation: rise 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }\n"
     "    .r1 { animation-delay: 0.15s; }\n"
@@ -97,11 +90,6 @@ BAR_STYLE = (
     + "    @keyframes bar-grow { from { width: 0; } }\n"
     "  </style>\n"
 )
-TYPING_LINES_FONT = 15
-TYPING_CYCLE = 18.0
-TYPING_STEP = 4.0
-TYPING_TYPE = 2.5
-TYPING_CHAR_W = 9
 NOW_FIELDS = ("currently", "learning", "focus")
 
 
@@ -388,87 +376,6 @@ def repo_slug(name):
     return name.lower().replace("_", "-").replace(" ", "-")
 
 
-# ---------------------------------------------------------------- typing
-
-def _num(v):
-    return ("%.3f" % v).rstrip("0").rstrip(".")
-
-
-def _keyframes(name, stops):
-    body = "".join("      %s%% { %s }\n" % (_num(k), decl) for k, decl in sorted(stops.items()))
-    return "    @keyframes %s {\n%s    }\n" % (name, body)
-
-
-def typing_svg():
-    """Character-by-character typing over an 18s loop with a blinking block caret.
-
-    Each line is clipped by a rectangle whose width steps from 0 to the full line
-    width, one step per character (steps(n, end)). The caret block moves with the
-    same steps. Each caret is windowed by opacity so it appears only on the line
-    being typed, then blinks after the last line. The base state (no animation)
-    shows all four lines fully and hides the caret.
-    """
-    width, height = 900, 84
-    cycle = TYPING_CYCLE
-    cw = TYPING_CHAR_W
-    tops = [26, 41, 56, 71]
-    colors = [CYAN, TEXT, CYAN, GREEN]
-    last = len(TYPING_LINES) - 1
-
-    def pct(sec):
-        return sec / cycle * 100.0
-
-    css, defs, body = [], [], []
-    for i, line_text in enumerate(TYPING_LINES):
-        n = len(line_text)
-        full = n * cw
-        x0 = 450 - full / 2.0
-        start = i * TYPING_STEP
-        t_start, t_end = pct(start), pct(start + TYPING_TYPE)
-        steps = "animation-timing-function: steps(%d, end);" % n
-        clip = {0: "width: 0px;", t_start: "width: 0px; " + steps,
-                t_end: "width: %spx;" % _num(full), 100: "width: %spx;" % _num(full)}
-        move = {0: "transform: translateX(0px);", t_start: "transform: translateX(0px); " + steps,
-                t_end: "transform: translateX(%spx);" % _num(full),
-                100: "transform: translateX(%spx);" % _num(full)}
-        win = {}
-        if start == 0:
-            win[0] = "opacity: 1;"
-        else:
-            win[0] = "opacity: 0;"
-            win[t_start - 0.01] = "opacity: 0;"
-            win[t_start] = "opacity: 1;"
-        if i < last:
-            nxt = pct(start + TYPING_STEP)
-            win[nxt - 0.01] = "opacity: 1;"
-            win[nxt] = "opacity: 0;"
-            win[100] = "opacity: 0;"
-        else:
-            win[100] = "opacity: 1;"
-        css.append(_keyframes("type%d" % i, clip))
-        css.append(_keyframes("move%d" % i, move))
-        css.append(_keyframes("win%d" % i, win))
-        css.append("    .cl%d { animation: type%d %gs linear infinite; }\n" % (i, i, cycle))
-        css.append("    .m%d { animation: move%d %gs linear infinite; }\n" % (i, i, cycle))
-        css.append("    .w%d { opacity: 0; animation: win%d %gs linear infinite; }\n" % (i, i, cycle))
-        defs.append('    <clipPath id="k%d"><rect class="cl%d" x="%s" y="0" width="%s" height="%d" /></clipPath>\n'
-                    % (i, i, _num(x0), _num(full), height))
-        body.append('  <text class="ln" x="%s" y="%d" font-size="%d" fill="%s" textLength="%s" '
-                    'lengthAdjust="spacing" clip-path="url(#k%d)">%s</text>\n'
-                    % (_num(x0), tops[i], TYPING_LINES_FONT, colors[i], _num(full), i, esc(line_text)))
-        body.append('  <g class="w%d"><g class="m%d"><rect class="blk" x="%s" y="%d" width="%d" height="15" '
-                    'fill="%s" /></g></g>\n' % (i, i, _num(x0), tops[i] - 12, cw, CYAN))
-    css.append("    .blk { animation: blink 1.1s linear infinite; }\n")
-    css.append("    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }\n")
-
-    p = [svg_open(width, height, "Terminal typing profile introduction"), frame(width, height)]
-    p.append("  <defs>\n" + "".join(defs) + "  </defs>\n")
-    p.append("  <style>\n" + "".join(css) + REDUCED + "  </style>\n")
-    p.extend(body)
-    p.append("</svg>\n")
-    return "".join(p)
-
-
 # ---------------------------------------------------------------- stats
 
 def stats_card(user, repos):
@@ -519,32 +426,6 @@ def language_counts(repos):
         if lang:
             counts[lang] = counts.get(lang, 0) + 1
     return counts
-
-
-def langs_card(repos):
-    w, h = 495, 195
-    counts = language_counts(repos)
-    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:6]
-    total = sum(counts.values()) or 1
-    p = [svg_open(w, h, "Top programming languages card for " + OWNER), BAR_STYLE, frame(w, h)]
-    p.append(text(25, 35, "Top Languages", 16, CYAN, "bold"))
-    p.append(text(470, 35, "non-fork repositories", 11, MUTED, anchor="end"))
-    p.append(line(25, 48, 470, 48))
-    if not ranked:
-        p.append(text(25, 90, "No language data", 12, MUTED))
-    y = 74
-    for i, (lang, count) in enumerate(ranked):
-        pct = count / total * 100
-        color = LANG_COLOR.get(lang, RANK_COLORS[i % len(RANK_COLORS)])
-        p.append(circle(30, y - 4, 4.5, fill=color))
-        p.append(text(42, y, lang, 12, TEXT))
-        p.append(rect(150, y - 8, 250, 8, fill=BORDER, rx=4))
-        p.append(rect(150, y - 8, round(max(4.0, 250 * pct / 100), 1), 8, fill=color, rx=4,
-                      extra=' class="bar b%d"' % min(i, 5)))
-        p.append(text(470, y, "%.1f%%" % pct, 12, MUTED, anchor="end"))
-        y += 22
-    p.append("</svg>\n")
-    return "".join(p)
 
 
 # ---------------------------------------------------------------- trophies
@@ -917,9 +798,7 @@ def main():
         write("pin-%s.svg" % repo_slug(name), pin_card(by_name[name.lower()]))
 
 
-    write("typing.svg", typing_svg())
     write("stats.svg", stats_card(user, repos))
-    write("langs.svg", langs_card(repos))
     write("trophies.svg", trophies_card(user, repos))
     if contrib:
         write("waka-summary.svg", waka_summary(user, repos, contrib))
