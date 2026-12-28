@@ -3,10 +3,6 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=aminesalhi77&color=22D3EE&style=flat-square&labelColor=161B22&label=Profile+views" alt="GitHub profile views badge" />
-</div>
-
-<div align="center">
   <a href="https://github.com/aminesalhi77/Portfolio"><img src="https://img.shields.io/badge/Portfolio-GitHub-161B22?style=for-the-badge&logo=firefox&logoColor=22D3EE&labelColor=0D1117" alt="Portfolio repository on GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:salhiamine870@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0D1117" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/mohamed-amine-salhi-937698302"><img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=1793D1&labelColor=0D1117" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
