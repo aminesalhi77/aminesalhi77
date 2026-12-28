@@ -1,25 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="Top programming languages card for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-  <rect x="0" y="0" width="495" height="195" rx="8" fill="#0D1117" stroke="#21262D" />
+  <style>
+    .frame { animation: frame-glow 6s ease-in-out infinite; }
+    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="frame" x="0" y="0" width="495" height="195" rx="8" fill="#0D1117" stroke="#21262D" />
   <text x="25" y="35" font-size="16" font-weight="bold" fill="#22D3EE">Top Languages</text>
   <line x1="25" y1="48" x2="470" y2="48" stroke="#21262D" />
-  <rect x="25.0" y="62" width="89.0" height="8" fill="#1793D1" />
-  <rect x="114.0" y="62" width="89.0" height="8" fill="#22D3EE" />
-  <rect x="203.0" y="62" width="89.0" height="8" fill="#3FB950" />
-  <rect x="292.0" y="62" width="89.0" height="8" fill="#A855F7" />
-  <rect x="381.0" y="62" width="89.0" height="8" fill="#30363D" />
+  <rect x="25.0" y="62" width="74.2" height="8" fill="#1793D1" />
+  <rect x="99.2" y="62" width="74.2" height="8" fill="#22D3EE" />
+  <rect x="173.3" y="62" width="74.2" height="8" fill="#3FB950" />
+  <rect x="247.5" y="62" width="74.2" height="8" fill="#A855F7" />
+  <rect x="321.7" y="62" width="74.2" height="8" fill="#30363D" />
+  <rect x="395.8" y="62" width="74.2" height="8" fill="#8B949E" />
   <circle cx="30" cy="96" r="5" fill="#1793D1" />
-  <text x="41" y="100" font-size="12" fill="#E6EDF3">C#</text>
-  <text x="175" y="100" font-size="12" fill="#8B949E">20.0%</text>
+  <text x="41" y="100" font-size="12" fill="#E6EDF3">Python</text>
+  <text x="175" y="100" font-size="12" fill="#8B949E">16.7%</text>
   <circle cx="255" cy="96" r="5" fill="#22D3EE" />
-  <text x="266" y="100" font-size="12" fill="#E6EDF3">JavaScript</text>
-  <text x="400" y="100" font-size="12" fill="#8B949E">20.0%</text>
+  <text x="266" y="100" font-size="12" fill="#E6EDF3">C#</text>
+  <text x="400" y="100" font-size="12" fill="#8B949E">16.7%</text>
   <circle cx="30" cy="124" r="5" fill="#3FB950" />
-  <text x="41" y="128" font-size="12" fill="#E6EDF3">GDScript</text>
-  <text x="175" y="128" font-size="12" fill="#8B949E">20.0%</text>
+  <text x="41" y="128" font-size="12" fill="#E6EDF3">JavaScript</text>
+  <text x="175" y="128" font-size="12" fill="#8B949E">16.7%</text>
   <circle cx="255" cy="124" r="5" fill="#A855F7" />
-  <text x="266" y="128" font-size="12" fill="#E6EDF3">HTML</text>
-  <text x="400" y="128" font-size="12" fill="#8B949E">20.0%</text>
+  <text x="266" y="128" font-size="12" fill="#E6EDF3">GDScript</text>
+  <text x="400" y="128" font-size="12" fill="#8B949E">16.7%</text>
   <circle cx="30" cy="152" r="5" fill="#30363D" />
-  <text x="41" y="156" font-size="12" fill="#E6EDF3">PHP</text>
-  <text x="175" y="156" font-size="12" fill="#8B949E">20.0%</text>
+  <text x="41" y="156" font-size="12" fill="#E6EDF3">HTML</text>
+  <text x="175" y="156" font-size="12" fill="#8B949E">16.7%</text>
+  <circle cx="255" cy="152" r="5" fill="#8B949E" />
+  <text x="266" y="156" font-size="12" fill="#E6EDF3">PHP</text>
+  <text x="400" y="156" font-size="12" fill="#8B949E">16.7%</text>
 </svg>

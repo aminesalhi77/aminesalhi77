@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Profile trophy cards for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-  <rect x="0" y="0" width="900" height="220" rx="8" fill="#0D1117" stroke="#21262D" />
+  <style>
+    .frame { animation: frame-glow 6s ease-in-out infinite; }
+    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="frame" x="0" y="0" width="900" height="220" rx="8" fill="#0D1117" stroke="#21262D" />
   <text x="25" y="35" font-size="16" font-weight="bold" fill="#22D3EE">Profile Trophies</text>
   <line x1="25" y1="48" x2="875" y2="48" stroke="#21262D" />
   <rect x="25" y="64" width="200" height="86" rx="8" fill="#161B22" stroke="#21262D" />
@@ -17,7 +22,7 @@
   <ellipse cx="495" cy="107" rx="6" ry="14" fill="none" stroke="#3FB950" stroke-width="1.2" />
   <line x1="481" y1="107" x2="509" y2="107" stroke="#3FB950" stroke-width="1.2" />
   <text x="527" y="102" font-size="13" font-weight="bold" fill="#E6EDF3">Polyglot</text>
-  <text x="527" y="126" font-size="16" font-weight="bold" fill="#3FB950">5 languages</text>
+  <text x="527" y="126" font-size="16" font-weight="bold" fill="#3FB950">6 languages</text>
   <rect x="685" y="64" width="200" height="86" rx="8" fill="#161B22" stroke="#21262D" />
   <circle cx="705" cy="95" r="3.4" fill="none" stroke="#A855F7" stroke-width="1.6" />
   <circle cx="725" cy="95" r="3.4" fill="none" stroke="#A855F7" stroke-width="1.6" />

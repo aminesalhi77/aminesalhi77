@@ -24,6 +24,7 @@ In CI the workflow passes secrets.GITHUB_TOKEN.
 
 import json
 import os
+import re
 import sys
 import urllib.request
 import urllib.error
@@ -136,7 +137,35 @@ def fmt(n):
     return str(n)
 
 
+FRAME_CSS = (
+    "  <style>\n"
+    "    .frame { animation: frame-glow 6s ease-in-out infinite; }\n"
+    "    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }\n"
+    "    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }\n"
+    "  </style>\n"
+)
+FRAME_FILES = {"stats.svg", "langs.svg", "trophies.svg", "metrics.svg"}
+
+
+def add_frame_motion(content):
+    """Tag the outer card frame and insert frame-glow CSS after the root <svg> line.
+
+    Only the frame border animates; text stays static. Base stroke is #21262D,
+    so the card is fully visible if animation is stripped.
+    """
+    if "<style" in content:
+        return content
+    content, n = re.subn(
+        r'(<rect )(x="0" y="0" width="\d+" height="\d+" rx="8")',
+        r'\1class="frame" \2', content, count=1)
+    assert n == 1, "frame rect not found"
+    head, rest = content.split("\n", 1)
+    return head + "\n" + FRAME_CSS + rest
+
+
 def write(name, content):
+    if name.startswith("pin-") or name in FRAME_FILES:
+        content = add_frame_motion(content)
     path = os.path.join(ASSETS, name)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(content)
@@ -241,6 +270,8 @@ def typing_svg():
         % (width, height, BG, BORDER)
     )
     parts.append("  <style>\n")
+    parts.append("    .caret { animation: caret 1.1s steps(1) infinite; }\n")
+    parts.append("    @keyframes caret { 0%, 49% { fill: #22D3EE; } 50%, 100% { fill: #0D1117; } }\n")
     for i in range(len(TYPING_LINES)):
         begin = 0.5 + i * 2.5          # seconds at which line i starts revealing
         done = begin + 1.8             # seconds at which line i is fully shown
@@ -251,12 +282,16 @@ def typing_svg():
             "    @keyframes reveal%d { 0%%, %.2f%% { opacity: 0; } %.2f%%, 100%% { opacity: 1; } }\n"
             % (i + 1, b_pct, d_pct)
         )
+    parts.append("    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }\n")
     parts.append("  </style>\n")
     for i, line in enumerate(TYPING_LINES):
         y = top + i * line_h
+        caret = ""
+        if i == len(TYPING_LINES) - 1:
+            caret = '<tspan class="caret" fill="%s">\u2588</tspan>' % CYAN
         parts.append(
-            '  <text x="450" y="%d" font-size="15" fill="%s" text-anchor="middle" class="l%d">%s</text>\n'
-            % (y, CYAN, i + 1, esc(line))
+            '  <text x="450" y="%d" font-size="15" fill="%s" text-anchor="middle" class="l%d">%s%s</text>\n'
+            % (y, CYAN, i + 1, esc(line), caret)
         )
     parts.append("</svg>\n")
     return "".join(parts)

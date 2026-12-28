@@ -9,4 +9,10 @@
     </linearGradient>
   </defs>
   <rect x="0" y="5" width="900" height="2" rx="1" fill="url(#dividerGradient)" />
+  <circle class="dot" cx="450" cy="6" r="2" fill="#E6EDF3" opacity="1" />
+  <style>
+    .dot { animation: dot-pulse 2.4s ease-in-out infinite; }
+    @keyframes dot-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
 </svg>

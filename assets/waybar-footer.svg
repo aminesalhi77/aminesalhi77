@@ -6,8 +6,15 @@
       <stop offset="100%" stop-color="#A855F7" />
     </linearGradient>
   </defs>
+  <style>
+    .online { animation: online-pulse 2s ease-in-out infinite; }
+    @keyframes online-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    .active { animation: pill-glow 3.5s ease-in-out infinite; }
+    @keyframes pill-glow { 0%, 100% { fill-opacity: 0.22; } 50% { fill-opacity: 0.38; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
   <rect x="8" y="4" width="884" height="40" rx="10" fill="#161B22" stroke="url(#wbBorder)" stroke-width="1.2" />
-  <rect x="24" y="14" width="76" height="20" rx="6" fill="#1793D1" fill-opacity="0.22" stroke="#1793D1" />
+  <rect class="active" x="24" y="14" width="76" height="20" rx="6" fill="#1793D1" fill-opacity="0.22" stroke="#1793D1" />
   <text x="62" y="28" font-size="11" fill="#22D3EE" text-anchor="middle">1: Web</text>
   <rect x="108" y="14" width="100" height="20" rx="6" fill="#0D1117" stroke="#30363D" />
   <text x="158" y="28" font-size="11" fill="#E6EDF3" text-anchor="middle">2: Desktop</text>
@@ -18,6 +25,6 @@
   <!-- TODO: confirm portfolio URL -->
   <text x="500" y="28" font-size="12" fill="#8B949E" text-anchor="middle">portfolio: &lt;fill in&gt;</text>
   <rect x="764" y="14" width="108" height="20" rx="10" fill="#0D1117" stroke="#3FB950" stroke-opacity="0.6" />
-  <circle cx="782" cy="24" r="4" fill="#3FB950" opacity="1" />
+  <circle class="online" cx="782" cy="24" r="4" fill="#3FB950" opacity="1" />
   <text x="796" y="28" font-size="11" font-weight="bold" fill="#3FB950">Online</text>
 </svg>
