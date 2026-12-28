@@ -37,6 +37,10 @@
     └── bk-prod
 ```
 
+<div align="center">
+  <img src="./assets/matrix-rain.svg" alt="Animated matrix rain band of ASCII characters" width="900" />
+</div>
+
 ### Skills
 
 <div align="center">
@@ -108,6 +112,12 @@
 </div>
 
 <!--END_SECTION:waka-->
+
+### Now
+
+<div align="center">
+  <img src="./assets/now.svg" alt="Current focus, learning, and build status card" width="900" />
+</div>
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 80" width="900" height="80" role="img" aria-label="Matrix rain band of ASCII characters" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <style>
+    .enter { animation: enter 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fall { 0% { transform: translateY(-80px); opacity: 0; } 15% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(80px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g class="enter">
+  <rect x="0" y="0" width="900" height="80" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <text x="9" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.53" style="animation: fall 5.08s linear -0.71s infinite;">2245163</text>
+  <text x="27" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.18" style="animation: fall 6.13s linear -1.64s infinite;">R76R82R</text>
+  <text x="45" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.59" style="animation: fall 4.19s linear -1.4s infinite;">8HR4A0A</text>
+  <text x="63" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.27" style="animation: fall 6.08s linear -3.37s infinite;">36786A1</text>
+  <text x="81" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.18" style="animation: fall 6.91s linear -4.64s infinite;">81R4AC5</text>
+  <text x="99" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.36" style="animation: fall 6.56s linear -1.45s infinite;">A8780C3</text>
+  <text x="117" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.47" style="animation: fall 3.97s linear -1.52s infinite;">ACHA58C</text>
+  <text x="135" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.76" style="animation: fall 4.62s linear -0.91s infinite;">9A9244R</text>
+  <text x="153" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.64" style="animation: fall 6.05s linear -1.04s infinite;">C72R02H</text>
+  <text x="171" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.28" style="animation: fall 6.55s linear -2.08s infinite;">R4809C5</text>
+  <text x="189" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.65" style="animation: fall 3.25s linear -2.05s infinite;">RC2H279</text>
+  <text x="207" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.54" style="animation: fall 4.93s linear -4.43s infinite;">RC409C6</text>
+  <text x="225" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.39" style="animation: fall 3.11s linear -1.91s infinite;">3H5HA46</text>
+  <text x="243" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.75" style="animation: fall 3.66s linear -0.34s infinite;">H79CCCH</text>
+  <text x="261" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.39" style="animation: fall 3.92s linear -2.71s infinite;">6R01CHR</text>
+  <text x="279" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.38" style="animation: fall 5.55s linear -0.17s infinite;">3183R66</text>
+  <text x="297" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.49" style="animation: fall 3.83s linear -0.8s infinite;">57701R8</text>
+  <text x="315" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.54" style="animation: fall 6.81s linear -3.09s infinite;">72CCA12</text>
+  <text x="333" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.47" style="animation: fall 7.55s linear -2.34s infinite;">1610AR0</text>
+  <text x="351" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.75" style="animation: fall 3.34s linear -2.89s infinite;">R3192A0</text>
+  <text x="369" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.89" style="animation: fall 3.11s linear -2.2s infinite;">5842C4C</text>
+  <text x="387" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.65" style="animation: fall 5.73s linear -2.03s infinite;">R2094R8</text>
+  <text x="405" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.54" style="animation: fall 4.63s linear -2.52s infinite;">4HA711C</text>
+  <text x="423" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.66" style="animation: fall 6.56s linear -5.73s infinite;">369R941</text>
+  <text x="441" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.48" style="animation: fall 7.23s linear -2.46s infinite;">RA84341</text>
+  <text x="459" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.46" style="animation: fall 3.99s linear -3.35s infinite;">87H13H0</text>
+  <text x="477" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.55" style="animation: fall 7.46s linear -5.6s infinite;">R78A4R8</text>
+  <text x="495" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.47" style="animation: fall 6.52s linear -4.95s infinite;">7775H20</text>
+  <text x="513" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.54" style="animation: fall 6.31s linear -1.51s infinite;">1A79612</text>
+  <text x="531" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.30" style="animation: fall 7.58s linear -7.46s infinite;">1249085</text>
+  <text x="549" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.42" style="animation: fall 6.79s linear -5.52s infinite;">H3191C5</text>
+  <text x="567" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.40" style="animation: fall 3.72s linear -1.42s infinite;">5C2A538</text>
+  <text x="585" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.20" style="animation: fall 5.91s linear -4.4s infinite;">7CAH4C8</text>
+  <text x="603" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.25" style="animation: fall 5.08s linear -0.99s infinite;">26AA584</text>
+  <text x="621" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.87" style="animation: fall 6.94s linear -3.09s infinite;">53H05C0</text>
+  <text x="639" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.57" style="animation: fall 4.93s linear -3.82s infinite;">9CRC498</text>
+  <text x="657" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.28" style="animation: fall 7.3s linear -7.16s infinite;">7998869</text>
+  <text x="675" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.29" style="animation: fall 3.69s linear -0.85s infinite;">C85A167</text>
+  <text x="693" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.85" style="animation: fall 5.38s linear -0.5s infinite;">RRRC228</text>
+  <text x="711" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.63" style="animation: fall 7.66s linear -5.47s infinite;">273918A</text>
+  <text x="729" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.20" style="animation: fall 4.93s linear -0.93s infinite;">6A94HA2</text>
+  <text x="747" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.89" style="animation: fall 6.9s linear -0.11s infinite;">297C6AH</text>
+  <text x="765" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.54" style="animation: fall 6.08s linear -2.45s infinite;">AR4164R</text>
+  <text x="783" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.76" style="animation: fall 6.34s linear -1.1s infinite;">HHA093R</text>
+  <text x="801" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.21" style="animation: fall 3.94s linear -3.91s infinite;">R018416</text>
+  <text x="819" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.42" style="animation: fall 6.13s linear -5.43s infinite;">8AR9981</text>
+  <text x="837" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#22D3EE" fill-opacity="0.38" style="animation: fall 4.41s linear -1.85s infinite;">H0806A1</text>
+  <text x="855" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.31" style="animation: fall 6.69s linear -5.76s infinite;">0C28C03</text>
+  <text x="873" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.44" style="animation: fall 5.15s linear -4.24s infinite;">C58HR18</text>
+  <text x="891" y="10" dy="0 11 11 11 11 11 11" font-size="9" fill="#3FB950" fill-opacity="0.67" style="animation: fall 4.57s linear -0.4s infinite;">R9512A4</text>
+  </g>
+</svg>
