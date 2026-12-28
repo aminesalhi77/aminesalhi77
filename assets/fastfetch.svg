@@ -21,7 +21,7 @@
   <rect x="0" y="32" width="4" height="228" fill="#1793D1" />
   <rect class="mark-glow" x="29" y="68" width="164" height="164" rx="12" fill="#1793D1" fill-opacity="0.06" stroke="#1793D1" stroke-width="1.5" stroke-opacity="0.6" />
   <!-- CachyOS mark: CachyOS/CachyOS-icons White/CachyOS.svg, recoloured to the locked palette. -->
-  <g transform="translate(37.08,76.08) scale(2.31)">
+  <g transform="translate(-41.30,50.39) scale(0.3369)">
     <path d="M 340.70181,142.33354 H 527.16034 L 479.95858,224.0895 H 378.83956 l -42.13335,72.97713 42.72023,73.99374 h 197.24578 l -48.40146,83.83394 H 336.69907 L 244.27316,294.80782 332.75762,141.54814 Z" fill="#22D3EE" stroke="none" />
     <path d="m 332.75762,141.54814 147.20096,82.54136 47.20176,-81.75596 z" fill="#22D3EE" stroke="none" />
     <path d="m 379.42644,371.06037 -42.72737,83.83394 h 191.57169 l 48.40146,-83.83394 z" fill="#22D3EE" stroke="none" />
