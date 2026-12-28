@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="./assets/typing.svg" alt="Terminal typing profile introduction" width="900" />
-</div>
-
-<div align="center">
   <img src="./assets/typing-demo.gif" width="900" alt="Animated terminal typing demo of the development profile" />
 </div>
 
