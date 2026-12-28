@@ -3,6 +3,10 @@
 </div>
 
 <div align="center">
+  <img src="./assets/typing-demo.gif" width="900" alt="Animated terminal typing demo of the development profile" />
+</div>
+
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=aminesalhi77&color=22D3EE&style=flat-square&labelColor=161B22&label=Profile+views" alt="GitHub profile views badge" />
 </div>
 
@@ -23,7 +27,7 @@
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
 <div align="center">
-  <img src="./assets/matrix-rain.svg" alt="Animated matrix rain band of ASCII characters" width="900" />
+  <img src="./assets/matrix-rain.gif" alt="Animated matrix rain band of ASCII characters" width="900" />
 </div>
 
 ### Skills
@@ -31,6 +35,10 @@
 <div align="center">
   <!-- skillicons.dev supports theme=dark or theme=light; custom colors are not supported. -->
   <img src="https://skillicons.dev/icons?i=ts,react,nodejs,php,rust,tauri,cpp,qt,postgres,mysql,py,linux,arch,git,github&theme=dark" alt="Development skill icons in dark theme" />
+</div>
+
+<div align="center">
+  <img src="./assets/progress-bars.gif" width="900" alt="Animated language breakdown bars from GitHub repository data" />
 </div>
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
@@ -110,7 +118,7 @@
 ### Contribution Graph
 
 <div align="center">
-  <img src="./assets/contribution-snake.svg" alt="Contribution calendar with a snake path through active days" width="900" />
+  <img src="./assets/contribution-snake.gif" alt="Animated contribution calendar with a snake path through active days" width="900" />
 </div>
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
