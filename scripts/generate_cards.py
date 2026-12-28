@@ -51,7 +51,14 @@ GREEN = "#3FB950"
 PURPLE = "#A855F7"
 FONT = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
-PIN_REPOS = ["Portfolio", "StudyHub", "Deck-of-doom", "Nemsis", "black_deck_re"]
+# Public repositories are read from the GitHub API. Private repositories cannot be
+# read with the workflow token, so they are rendered as name-only cards.
+PUBLIC_REPOS = ["StudyHub", "Nemsis", "Portfolio", "Deck-of-doom", "black_deck_re", "BlueToolkit"]
+PRIVATE_REPOS = ["VOID_Player", "BK-Prod", "System Whisperer"]
+# Top grid, in display order (public and private mixed).
+TOP_REPOS = ["VOID_Player", "BK-Prod", "StudyHub", "Nemsis", "System Whisperer"]
+# Shown in the "See all repositories" section.
+OTHER_REPOS = ["Portfolio", "Deck-of-doom", "black_deck_re", "BlueToolkit"]
 
 # Stable language-to-palette mapping so the same language is the same colour everywhere.
 LANG_COLOR = {
@@ -151,7 +158,7 @@ def fetch_profile():
     except Exception as exc:  # noqa: BLE001
         raise DataError("GitHub REST request failed: %s" % exc)
     by_name = {r["name"].lower(): r for r in repos}
-    for name in PIN_REPOS:
+    for name in PUBLIC_REPOS:
         if name.lower() not in by_name:
             raise DataError("pinned repository not found: " + name)
     return user, repos, by_name
@@ -374,6 +381,26 @@ def pin_card(repo):
     p.append(text(232, fy, fmt(forks), 12, MUTED))
     if updated:
         p.append(text(w - 20, fy, "Updated " + updated, 11, MUTED, anchor="end"))
+    p.append("</svg>\n")
+    return "".join(p)
+
+
+def repo_slug(name):
+    return name.lower().replace("_", "-").replace(" ", "-")
+
+
+def private_pin_card(name):
+    """Name-only card for a private repository. No metrics are shown because they cannot be read."""
+    w, h = 400, 130
+    p = [svg_open(w, h, "Private repository card: " + name), frame(w, h), rect(0, 0, 4, h, fill=PURPLE, rx=2)]
+    p.append(icon_repo(27, 22, PURPLE))
+    p.append(text(42, 27, name, 14, CYAN, "bold"))
+    p.append(rect(w - 78, 14, 58, 18, fill=PANEL, stroke=BORDER_SOFT, rx=9))
+    p.append(text(w - 49, 27, "Private", 10, MUTED, anchor="middle"))
+    p.append(line(20, 42, w - 20, 42))
+    p.append(text(20, 62, "Private repository", 12, MUTED))
+    p.append(line(20, 96, w - 20, 96))
+    p.append(text(20, 116, "Source not public", 11, MUTED))
     p.append("</svg>\n")
     return "".join(p)
 
@@ -903,9 +930,10 @@ def main():
         return 1
     contrib = fetch_contributions()
 
-    for name in PIN_REPOS:
-        slug = name.lower().replace("_", "-")
-        write("pin-%s.svg" % slug, pin_card(by_name[name.lower()]))
+    for name in PUBLIC_REPOS:
+        write("pin-%s.svg" % repo_slug(name), pin_card(by_name[name.lower()]))
+    for name in PRIVATE_REPOS:
+        write("pin-%s.svg" % repo_slug(name), private_pin_card(name))
 
     write("typing.svg", typing_svg())
     write("stats.svg", stats_card(user, repos))

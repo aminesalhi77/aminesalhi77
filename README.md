@@ -53,31 +53,36 @@
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
-### Public Repositories
+### Top Repositories
 
 <div align="center">
-  <a href="https://github.com/aminesalhi77/Portfolio">
-    <img src="./assets/pin-portfolio.svg" alt="Portfolio repository pin card" />
-  </a>
-  <a href="https://github.com/aminesalhi77/StudyHub">
-    <img src="./assets/pin-studyhub.svg" alt="StudyHub repository pin card" />
-  </a>
+  <img src="./assets/pin-void-player.svg" alt="VOID_Player private repository card" />
+  <img src="./assets/pin-bk-prod.svg" alt="BK-Prod private repository card" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/aminesalhi77/Deck-of-doom">
-    <img src="./assets/pin-deck-of-doom.svg" alt="Deck-of-doom repository pin card" />
-  </a>
-  <a href="https://github.com/aminesalhi77/Nemsis">
-    <img src="./assets/pin-nemsis.svg" alt="Nemsis repository pin card" />
-  </a>
+  <a href="https://github.com/aminesalhi77/StudyHub"><img src="./assets/pin-studyhub.svg" alt="StudyHub repository pin card" /></a>
+  <a href="https://github.com/aminesalhi77/Nemsis"><img src="./assets/pin-nemsis.svg" alt="Nemsis repository pin card" /></a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/aminesalhi77/black_deck_re">
-    <img src="./assets/pin-black-deck-re.svg" alt="black_deck_re repository pin card" />
-  </a>
+  <img src="./assets/pin-system-whisperer.svg" alt="System Whisperer private repository card" />
 </div>
+
+<details>
+  <summary>See all repositories</summary>
+
+<div align="center">
+  <a href="https://github.com/aminesalhi77/Portfolio"><img src="./assets/pin-portfolio.svg" alt="Portfolio repository pin card" /></a>
+  <a href="https://github.com/aminesalhi77/Deck-of-doom"><img src="./assets/pin-deck-of-doom.svg" alt="Deck-of-doom repository pin card" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/aminesalhi77/black_deck_re"><img src="./assets/pin-black-deck-re.svg" alt="black_deck_re repository pin card" /></a>
+  <a href="https://github.com/aminesalhi77/BlueToolkit"><img src="./assets/pin-bluetoolkit.svg" alt="BlueToolkit fork pin card" /></a>
+</div>
+
+</details>
 
 ### Private / External Projects
 
