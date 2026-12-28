@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Illustrative btop-style skills load and sparklines" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <!-- Bars and sparklines are illustrative placeholders, not measured values. -->
+  <!-- TODO: replace illustrative bars and sparklines with measured values when available. -->
+  <rect x="0" y="0" width="900" height="360" rx="8" fill="#0D1117" stroke="#21262D" />
+  <rect x="0" y="0" width="900" height="32" rx="8" fill="#161B22" />
+  <rect x="0" y="24" width="900" height="8" fill="#161B22" />
+  <circle cx="28" cy="16" r="6" fill="#F85149" />
+  <circle cx="46" cy="16" r="6" fill="#D29922" />
+  <circle cx="64" cy="16" r="6" fill="#3FB950" />
+  <text x="82" y="20" font-size="13" fill="#8B949E">amine@cachyos: ~/btop</text>
+  <rect x="0" y="32" width="4" height="328" fill="#1793D1" />
+  <text x="32" y="56" font-size="12" fill="#22D3EE">SKILLS / LOAD</text>
+  <text x="820" y="56" font-size="12" fill="#A855F7" text-anchor="end">ILLUSTRATIVE</text>
+  <text x="32" y="84" font-size="13" fill="#E6EDF3">Web Full-Stack</text>
+  <rect x="220" y="74" width="400" height="10" rx="5" fill="#21262D" />
+  <rect x="220" y="74" width="344" height="10" rx="5" fill="#1793D1" />
+  <text x="650" y="84" font-size="13" fill="#1793D1" text-anchor="end">86%</text>
+  <text x="32" y="108" font-size="13" fill="#E6EDF3">Rust/Tauri</text>
+  <rect x="220" y="98" width="400" height="10" rx="5" fill="#21262D" />
+  <rect x="220" y="98" width="312" height="10" rx="5" fill="#A855F7" />
+  <text x="650" y="108" font-size="13" fill="#A855F7" text-anchor="end">78%</text>
+  <text x="32" y="132" font-size="13" fill="#E6EDF3">C++/Qt6</text>
+  <rect x="220" y="122" width="400" height="10" rx="5" fill="#21262D" />
+  <rect x="220" y="122" width="288" height="10" rx="5" fill="#22D3EE" />
+  <text x="650" y="132" font-size="13" fill="#22D3EE" text-anchor="end">72%</text>
+  <text x="32" y="156" font-size="13" fill="#E6EDF3">Linux/Sys</text>
+  <rect x="220" y="146" width="400" height="10" rx="5" fill="#21262D" />
+  <rect x="220" y="146" width="328" height="10" rx="5" fill="#3FB950" />
+  <text x="650" y="156" font-size="13" fill="#3FB950" text-anchor="end">82%</text>
+  <text x="32" y="180" font-size="13" fill="#E6EDF3">BI/Data</text>
+  <rect x="220" y="170" width="400" height="10" rx="5" fill="#21262D" />
+  <rect x="220" y="170" width="272" height="10" rx="5" fill="#1793D1" />
+  <text x="650" y="180" font-size="13" fill="#1793D1" text-anchor="end">68%</text>
+  <text x="32" y="204" font-size="13" fill="#E6EDF3">AI/RAG</text>
+  <rect x="220" y="194" width="400" height="10" rx="5" fill="#21262D" />
+  <rect x="220" y="194" width="296" height="10" rx="5" fill="#A855F7" />
+  <text x="650" y="204" font-size="13" fill="#A855F7" text-anchor="end">74%</text>
+  <text x="32" y="238" font-size="12" fill="#8B949E">SPARKLINES / VISUAL PLACEHOLDERS</text>
+  <text x="32" y="262" font-size="12" fill="#8B949E">spark 01</text>
+  <polyline points="32,314 58,306 84,310 110,296 136,302 162,288 188,294 214,280 240,286 270,274" fill="none" stroke="#1793D1" stroke-width="2" />
+  <text x="320" y="262" font-size="12" fill="#8B949E">spark 02</text>
+  <polyline points="320,314 346,308 372,312 398,298 424,304 450,290 476,296 502,282 528,288 558,276" fill="none" stroke="#A855F7" stroke-width="2" />
+  <text x="608" y="262" font-size="12" fill="#8B949E">spark 03</text>
+  <polyline points="608,314 634,306 660,310 686,296 712,302 738,288 764,294 790,280 816,286 846,274" fill="none" stroke="#3FB950" stroke-width="2" />
+  <text x="32" y="338" font-size="12" fill="#8B949E">* illustrative load, not measured benchmarks; bars and sparklines are visual placeholders.</text>
+</svg>
