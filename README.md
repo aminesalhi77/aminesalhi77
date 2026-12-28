@@ -22,24 +22,6 @@
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
-### ~/dev
-
-```text
-~/dev
-├── web/
-│   ├── ts · react · node.js · php
-│   └── portfolio · studyhub
-├── desktop/
-│   ├── rust · tauri · c++ · qt6
-│   └── void_player · system-whisperer
-├── data-ai/
-│   └── postgresql · mysql · python · rag · automation
-├── system/
-│   └── cachyos · kde-plasma · fish · konsole · neovim
-└── private/
-    └── bk-prod
-```
-
 <div align="center">
   <img src="./assets/matrix-rain.svg" alt="Animated matrix rain band of ASCII characters" width="900" />
 </div>
@@ -89,30 +71,6 @@
 
 </details>
 
-### Private / External Projects
-
-| Project | Description | Stack | Status |
-|---|---|---|---|
-| VOID_Player | Undisclosed | Undisclosed | Public |
-| System Whisperer | Undisclosed | Undisclosed | Public |
-| BK-Prod | Undisclosed | Undisclosed | Public |
-
-<details>
-  <summary>Full Project Archive</summary>
-
-| Repository | Language | Visibility | Description |
-|---|---|---|---|
-| Portfolio | HTML | Public | Public repository |
-| StudyHub | PHP | Public | Public repository |
-| Deck-of-doom | JavaScript | Public | Public repository |
-| Nemsis | GDScript | Public | Public repository |
-| black_deck_re | C# | Public | Public repository |
-| BlueToolkit | — | Public (fork) | Forked repository |
-| VOID_Player | Undisclosed | Public | Undisclosed |
-| System Whisperer | Undisclosed | Public | Undisclosed |
-| BK-Prod | Undisclosed | Public | Undisclosed |
-
-</details>
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
