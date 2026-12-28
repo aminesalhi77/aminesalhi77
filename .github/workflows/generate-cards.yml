@@ -1,5 +1,5 @@
 # Regenerates the self-hosted profile SVGs (pin cards, typing, stats, langs,
-# trophies, metrics) from the GitHub API and commits the updated assets/*.svg.
+# trophies, streak, now, matrix band) from the GitHub API and commits the updated assets/*.svg.
 # Replaces the broken github-readme-stats / github-profile-trophy / readme-typing-svg
 # third-party cards with static files rendered from this repository.
 name: Generate Profile Cards
