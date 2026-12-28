@@ -53,7 +53,7 @@
     <text x="220" y="78" font-size="13" fill="#E6EDF3">DE: <tspan fill="#22D3EE">KDE Plasma</tspan></text>
     <text x="220" y="98" font-size="13" fill="#E6EDF3">Shell: <tspan fill="#22D3EE">fish</tspan></text>
     <text x="220" y="118" font-size="13" fill="#E6EDF3">Terminal: <tspan fill="#22D3EE">Konsole</tspan></text>
-    <text x="220" y="138" font-size="13" fill="#E6EDF3">Editor: <tspan fill="#22D3EE">Neovim</tspan></text>
+    <text x="220" y="138" font-size="13" fill="#E6EDF3">Editor: <tspan fill="#22D3EE">Cursor</tspan></text>
     <text x="220" y="158" font-size="13" fill="#E6EDF3">Stack: <tspan fill="#22D3EE">TypeScript / React / Node.js / PHP / Rust / Tauri / C++ / Qt6</tspan></text>
     <text x="220" y="178" font-size="13" fill="#E6EDF3">Data / AI: <tspan fill="#22D3EE">PostgreSQL / MySQL / Python / RAG / Automation</tspan></text>
     <text x="220" y="198" font-size="13" fill="#8B949E">Role: <tspan fill="#22D3EE">Full-Stack &amp; Desktop Developer</tspan></text>

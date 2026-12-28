@@ -30,7 +30,7 @@
 
 <div align="center">
   <!-- skillicons.dev supports theme=dark or theme=light; custom colors are not supported. -->
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,php,rust,tauri,cpp,qt,postgres,mysql,py,linux,arch,neovim,git,github&theme=dark" alt="Development skill icons in dark theme" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,php,rust,tauri,cpp,qt,postgres,mysql,py,linux,arch,git,github&theme=dark" alt="Development skill icons in dark theme" />
 </div>
 
 <img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
@@ -123,7 +123,7 @@
     <li>Desktop Environment: KDE Plasma</li>
     <li>Shell: fish</li>
     <li>Terminal: Konsole</li>
-    <li>Editor: Neovim</li>
+    <li>Editor: Cursor</li>
     <li>Role: Full-Stack &amp; Desktop Developer</li>
     <li>GitHub member since: 2024-02-02</li>
     <li>Status: Active</li>

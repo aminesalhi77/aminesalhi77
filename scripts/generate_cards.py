@@ -67,7 +67,7 @@ LANG_COLOR = {
 RANK_COLORS = [BLUE, CYAN, GREEN, PURPLE, MUTED]
 
 TYPING_LINES = [
-    "CachyOS + KDE Plasma + fish + Konsole + Neovim",
+    "CachyOS + KDE Plasma + fish + Konsole + Cursor",
     "Full-Stack Web & Desktop Developer",
     "Rust + Tauri | C++ + Qt6 | React + TypeScript",
     "Data & AI \u2014 PostgreSQL \u00b7 Python \u00b7 RAG",
@@ -607,7 +607,7 @@ def waka_summary(user, repos, contrib):
         p.append(circle(x + 11, 171, 4, fill=color))
         p.append(text(x + 20, 175, lang, 11, TEXT))
         x += cw + 8
-    p.append(text(25, 204, "Environment: CachyOS (Arch-based) \u00b7 KDE Plasma \u00b7 fish \u00b7 Konsole \u00b7 Neovim",
+    p.append(text(25, 204, "Environment: CachyOS (Arch-based) \u00b7 KDE Plasma \u00b7 fish \u00b7 Konsole \u00b7 Cursor",
                   12, MUTED))
     p.append("</svg>\n")
     return "".join(p)
