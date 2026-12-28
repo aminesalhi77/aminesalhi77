@@ -4,22 +4,35 @@
     @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect class="frame" x="0" y="0" width="495" height="195" rx="8" fill="#0D1117" stroke="#21262D" />
-  <text x="25" y="35" font-size="16" font-weight="bold" fill="#22D3EE">GitHub Stats</text>
-  <line x1="25" y1="48" x2="470" y2="48" stroke="#21262D" />
-  <circle cx="32" cy="74" r="4" fill="#1793D1" />
-  <text x="46" y="78" font-size="13" fill="#E6EDF3">Total Stars</text>
-  <text x="470" y="78" font-size="13" font-weight="bold" fill="#1793D1" text-anchor="end">11</text>
-  <circle cx="32" cy="98" r="4" fill="#22D3EE" />
-  <text x="46" y="102" font-size="13" fill="#E6EDF3">Total Forks</text>
-  <text x="470" y="102" font-size="13" font-weight="bold" fill="#22D3EE" text-anchor="end">0</text>
-  <circle cx="32" cy="122" r="4" fill="#3FB950" />
-  <text x="46" y="126" font-size="13" fill="#E6EDF3">Public Repos</text>
-  <text x="470" y="126" font-size="13" font-weight="bold" fill="#3FB950" text-anchor="end">8</text>
-  <circle cx="32" cy="146" r="4" fill="#A855F7" />
-  <text x="46" y="150" font-size="13" fill="#E6EDF3">Followers</text>
-  <text x="470" y="150" font-size="13" font-weight="bold" fill="#A855F7" text-anchor="end">5</text>
-  <circle cx="32" cy="170" r="4" fill="#8B949E" />
-  <text x="46" y="174" font-size="13" fill="#E6EDF3">Following</text>
-  <text x="470" y="174" font-size="13" font-weight="bold" fill="#8B949E" text-anchor="end">3</text>
+  <rect class="frame" x="0" y="0" width="495" height="195" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <text x="25" y="35" font-size="16" fill="#22D3EE" font-weight="bold">GitHub Stats</text>
+  <text x="470" y="35" font-size="12" fill="#8B949E" text-anchor="end">@aminesalhi77</text>
+  <line x1="25" y1="48" x2="470" y2="48" stroke="#21262D" stroke-width="1" />
+  <polygon points="40.00,70.50 41.49,73.95 45.23,74.30 42.41,76.78 43.23,80.45 40.00,78.53 36.77,80.45 37.59,76.78 34.77,74.30 38.51,73.95" fill="none" stroke="#1793D1" stroke-width="1.2" stroke-linejoin="round" />
+  <text x="56" y="80" font-size="13" fill="#E6EDF3">Total stars</text>
+  <text x="300" y="80" font-size="13" fill="#1793D1" font-weight="bold" text-anchor="end">11</text>
+  <circle cx="36.5" cy="93.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
+  <circle cx="43.5" cy="93.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
+  <circle cx="40" cy="102.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
+  <polyline points="36.5,95.4 40.0,100.6 43.5,95.4" fill="none" stroke="#22D3EE" stroke-width="1.2" />
+  <text x="56" y="102" font-size="13" fill="#E6EDF3">Forks received</text>
+  <text x="300" y="102" font-size="13" fill="#22D3EE" font-weight="bold" text-anchor="end">0</text>
+  <rect x="35" y="114" width="10" height="12" rx="1.5" fill="none" stroke="#3FB950" stroke-width="1.3" />
+  <line x1="37.5" y1="117.5" x2="42.5" y2="117.5" stroke="#3FB950" stroke-width="1.2" />
+  <line x1="37.5" y1="121" x2="42.5" y2="121" stroke="#3FB950" stroke-width="1.2" />
+  <text x="56" y="124" font-size="13" fill="#E6EDF3">Public repositories</text>
+  <text x="300" y="124" font-size="13" fill="#3FB950" font-weight="bold" text-anchor="end">8</text>
+  <circle cx="40" cy="139.5" r="2.6" fill="none" stroke="#A855F7" stroke-width="1.3" />
+  <path d="M 35.0 147.0 Q 40.0 140.5 45.0 147.0" fill="none" stroke="#A855F7" stroke-width="1.3" />
+  <text x="56" y="146" font-size="13" fill="#E6EDF3">Followers</text>
+  <text x="300" y="146" font-size="13" fill="#A855F7" font-weight="bold" text-anchor="end">5</text>
+  <circle cx="40" cy="161.5" r="2.6" fill="none" stroke="#8B949E" stroke-width="1.3" />
+  <path d="M 35.0 169.0 Q 40.0 162.5 45.0 169.0" fill="none" stroke="#8B949E" stroke-width="1.3" />
+  <text x="56" y="168" font-size="13" fill="#E6EDF3">Following</text>
+  <text x="300" y="168" font-size="13" fill="#8B949E" font-weight="bold" text-anchor="end">3</text>
+  <circle cx="390" cy="116" r="42" fill="none" stroke="#30363D" stroke-width="8" />
+  <circle cx="390" cy="116" r="42" fill="none" stroke="#22D3EE" stroke-width="8" pathLength="100" stroke-dasharray="87.5 100" stroke-linecap="round" transform="rotate(-90 390 116)" />
+  <text x="390" y="121" font-size="16" fill="#E6EDF3" font-weight="bold" text-anchor="middle">87.5%</text>
+  <text x="390" y="135" font-size="10" fill="#8B949E" text-anchor="middle">original</text>
+  <text x="390" y="182" font-size="10" fill="#8B949E" text-anchor="middle">Original repository share</text>
 </svg>

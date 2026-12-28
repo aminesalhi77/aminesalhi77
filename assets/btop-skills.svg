@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Illustrative btop-style skills load and sparklines" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-  <!-- Bars and sparklines are illustrative placeholders, not measured values. -->
-  <!-- TODO: replace illustrative bars and sparklines with measured values when available. -->
+  <!-- Bars and sparklines are illustrative, not measured values. -->
   <style>
     .bar { animation: bar-pulse 3.2s ease-in-out infinite; }
     @keyframes bar-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
@@ -42,12 +41,12 @@
   <rect x="220" y="194" width="400" height="10" rx="5" fill="#21262D" />
   <rect class="bar" x="220" y="194" width="296" height="10" rx="5" fill="#A855F7" />
   <text x="650" y="204" font-size="13" fill="#A855F7" text-anchor="end">74%</text>
-  <text x="32" y="238" font-size="12" fill="#8B949E">SPARKLINES / VISUAL PLACEHOLDERS</text>
+  <text x="32" y="238" font-size="12" fill="#8B949E">SPARKLINES · ILLUSTRATIVE</text>
   <text x="32" y="262" font-size="12" fill="#8B949E">spark 01</text>
   <polyline class="spark" points="32,314 58,306 84,310 110,296 136,302 162,288 188,294 214,280 240,286 270,274" fill="none" stroke="#1793D1" stroke-width="2" />
   <text x="320" y="262" font-size="12" fill="#8B949E">spark 02</text>
   <polyline class="spark" points="320,314 346,308 372,312 398,298 424,304 450,290 476,296 502,282 528,288 558,276" fill="none" stroke="#A855F7" stroke-width="2" />
   <text x="608" y="262" font-size="12" fill="#8B949E">spark 03</text>
   <polyline class="spark" points="608,314 634,306 660,310 686,296 712,302 738,288 764,294 790,280 816,286 846,274" fill="none" stroke="#3FB950" stroke-width="2" />
-  <text x="32" y="338" font-size="12" fill="#8B949E">* illustrative load, not measured benchmarks; bars and sparklines are visual placeholders.</text>
+  <text x="32" y="338" font-size="12" fill="#8B949E">* illustrative load, not measured benchmarks.</text>
 </svg>
