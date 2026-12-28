@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 130" width="400" height="130" role="img" aria-label="Repository pin card: Nemsis" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-  <rect x="0" y="0" width="400" height="130" rx="8" fill="#0D1117" stroke="#21262D" />
+  <style>
+    .frame { animation: frame-glow 6s ease-in-out infinite; }
+    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="frame" x="0" y="0" width="400" height="130" rx="8" fill="#0D1117" stroke="#21262D" />
   <rect x="0" y="0" width="4" height="130" rx="2" fill="#1793D1" />
   <text x="20" y="30" font-size="14" font-weight="bold" fill="#22D3EE">Nemsis</text>
   <rect x="332" y="16" width="52" height="18" rx="9" fill="#161B22" stroke="#30363D" />

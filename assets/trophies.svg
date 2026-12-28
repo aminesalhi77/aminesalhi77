@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Profile trophy cards for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-  <rect x="0" y="0" width="900" height="220" rx="8" fill="#0D1117" stroke="#21262D" />
+  <style>
+    .frame { animation: frame-glow 6s ease-in-out infinite; }
+    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect class="frame" x="0" y="0" width="900" height="220" rx="8" fill="#0D1117" stroke="#21262D" />
   <text x="25" y="35" font-size="16" font-weight="bold" fill="#22D3EE">Profile Trophies</text>
   <line x1="25" y1="48" x2="875" y2="48" stroke="#21262D" />
   <rect x="25" y="64" width="200" height="86" rx="8" fill="#161B22" stroke="#21262D" />
