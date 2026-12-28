@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="GitHub metrics for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
   <style>
+    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
     .frame { animation: frame-glow 6s ease-in-out infinite; }
     @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <g class="enter">
   <rect class="frame" x="0" y="0" width="900" height="300" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
   <rect x="0" y="0" width="900" height="32" rx="8" fill="#161B22" />
   <rect x="0" y="24" width="900" height="8" fill="#161B22" />
@@ -38,4 +41,5 @@
   <circle cx="483" cy="250" r="4" fill="#22D3EE" />
   <text x="497" y="255" font-size="13" fill="#E6EDF3">Member since</text>
   <text x="867" y="255" font-size="14" fill="#22D3EE" font-weight="bold" text-anchor="end">2024-02-02</text>
+  </g>
 </svg>

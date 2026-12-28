@@ -7,12 +7,24 @@
       <stop offset="82%" stop-color="#A855F7" stop-opacity="1" />
       <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
     </linearGradient>
+    <linearGradient id="sweepGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6EDF3" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E6EDF3" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#E6EDF3" stop-opacity="0" />
+    </linearGradient>
   </defs>
-  <rect x="0" y="5" width="900" height="2" rx="1" fill="url(#dividerGradient)" />
-  <circle class="dot" cx="450" cy="6" r="2" fill="#E6EDF3" opacity="1" />
   <style>
+    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .sweep { animation: sweep 5s ease-in-out infinite; }
+    @keyframes sweep { from { transform: translateX(0); } to { transform: translateX(1060px); } }
     .dot { animation: dot-pulse 2.4s ease-in-out infinite; }
     @keyframes dot-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <g class="enter">
+    <rect x="0" y="5" width="900" height="2" rx="1" fill="url(#dividerGradient)" />
+    <rect class="sweep" x="-160" y="5" width="160" height="2" fill="url(#sweepGradient)" />
+    <circle class="dot" cx="450" cy="6" r="2" fill="#E6EDF3" opacity="1" />
+  </g>
 </svg>

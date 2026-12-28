@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="GitHub statistics card for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
   <style>
+    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
     .frame { animation: frame-glow 6s ease-in-out infinite; }
     @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
+  <g class="enter">
   <rect class="frame" x="0" y="0" width="495" height="195" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
   <text x="25" y="35" font-size="16" fill="#22D3EE" font-weight="bold">GitHub Stats</text>
   <text x="470" y="35" font-size="12" fill="#8B949E" text-anchor="end">@aminesalhi77</text>
@@ -35,4 +38,5 @@
   <text x="390" y="121" font-size="16" fill="#E6EDF3" font-weight="bold" text-anchor="middle">87.5%</text>
   <text x="390" y="135" font-size="10" fill="#8B949E" text-anchor="middle">original</text>
   <text x="390" y="182" font-size="10" fill="#8B949E" text-anchor="middle">Original repository share</text>
+  </g>
 </svg>
