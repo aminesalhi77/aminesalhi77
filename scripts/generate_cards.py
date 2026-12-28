@@ -60,19 +60,20 @@ LANG_COLOR = {
 RANK_COLORS = [BLUE, CYAN, GREEN, PURPLE, MUTED]
 
 TYPING_LINES = [
-    "CachyOS + Hyprland + zsh + kitty + Neovim",
+    "CachyOS + KDE Plasma + fish + Konsole + Neovim",
     "Full-Stack Web & Desktop Developer",
     "Rust + Tauri | C++ + Qt6 | React + TypeScript",
     "Data & AI \u2014 PostgreSQL \u00b7 Python \u00b7 RAG",
 ]
 
 REDUCED = "    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }\n"
-FRAME_CSS = (
-    "  <style>\n"
+ENTER_CSS = (
+    "    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }\n"
+    "    @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }\n"
+)
+FRAME_RULE = (
     "    .frame { animation: frame-glow 6s ease-in-out infinite; }\n"
     "    @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }\n"
-    + REDUCED
-    + "  </style>\n"
 )
 FRAME_FILES = {"stats.svg", "langs.svg", "trophies.svg", "metrics.svg", "waka-summary.svg"}
 
@@ -552,7 +553,7 @@ def waka_summary(user, repos, contrib):
         p.append(circle(x + 11, 171, 4, fill=color))
         p.append(text(x + 20, 175, lang, 11, TEXT))
         x += cw + 8
-    p.append(text(25, 204, "Environment: CachyOS (Arch-based) \u00b7 Hyprland \u00b7 zsh \u00b7 kitty \u00b7 Neovim",
+    p.append(text(25, 204, "Environment: CachyOS (Arch-based) \u00b7 KDE Plasma \u00b7 fish \u00b7 Konsole \u00b7 Neovim",
                   12, MUTED))
     p.append("</svg>\n")
     return "".join(p)
@@ -634,24 +635,33 @@ def snake_svg(contrib):
 FRAME_RECT = re.compile(r'(<rect )(x="0" y="0" width="\d+" height="\d+" rx="8")')
 
 
-def add_frame_motion(content):
-    """Tag the outer card frame and insert frame-glow CSS after the root <svg> line.
+def add_motion(name, content):
+    """Add the entrance animation and ambient rules to a generated card.
 
-    Only the frame border animates. Base stroke is #21262D, so the card is fully
-    visible when animation is stripped.
+    The card body is wrapped in <g class="enter">, which fades and slides in
+    when the image renders. Ambient rules are limited to the card frame (pins
+    and summary cards) or to the card's own style block (typing, snake).
+    Every card keeps a fully visible base state.
     """
-    if "<style" in content:
-        return content
-    content, n = FRAME_RECT.subn(r'\1class="frame" \2', content, count=1)
-    if n != 1:
-        raise DataError("frame rect not found in generated card")
+    rules = ""
+    if name.startswith("pin-") or name in FRAME_FILES:
+        content, n = FRAME_RECT.subn(r'\1class="frame" \2', content, count=1)
+        if n != 1:
+            raise DataError("frame rect not found in %s" % name)
+        rules = FRAME_RULE
     head, rest = content.split("\n", 1)
-    return head + "\n" + FRAME_CSS + rest
+    inner = ""
+    m = re.search(r"  <style>\n(.*?)  </style>\n", rest, re.S)
+    if m:
+        inner = m.group(1).replace(REDUCED, "")
+        rest = rest[:m.start()] + rest[m.end():]
+    style = "  <style>\n" + ENTER_CSS + rules + inner + REDUCED + "  </style>\n"
+    body, tail = rest.rsplit("</svg>", 1)
+    return head + "\n" + style + '  <g class="enter">\n' + body + "  </g>\n</svg>" + tail
 
 
 def write(name, content):
-    if name.startswith("pin-") or name in FRAME_FILES:
-        content = add_frame_motion(content)
+    content = add_motion(name, content)
     if "<fill in" in content.lower() or "&lt;fill" in content.lower():
         raise DataError("placeholder text found in %s" % name)
     path = os.path.join(ASSETS, name)
