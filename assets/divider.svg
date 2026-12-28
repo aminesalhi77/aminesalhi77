@@ -14,7 +14,7 @@
     </linearGradient>
   </defs>
   <style>
-    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .enter { animation: enter 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
     @keyframes enter { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
     .sweep { animation: sweep 5s ease-in-out infinite; }
     @keyframes sweep { from { transform: translateX(0); } to { transform: translateX(1060px); } }

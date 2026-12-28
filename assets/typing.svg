@@ -1,24 +1,112 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="Terminal typing profile introduction" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
   <style>
-    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .enter { animation: enter 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
     @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-    .caret { animation: caret 1.1s steps(1) infinite; }
-    @keyframes caret { 0%, 49% { fill: #22D3EE; } 50%, 100% { fill: #0D1117; } }
-    .l1 { animation: reveal1 14s linear infinite; }
-    @keyframes reveal1 { 0%, 3.57% { opacity: 0; } 16.43%, 100% { opacity: 1; } }
-    .l2 { animation: reveal2 14s linear infinite; }
-    @keyframes reveal2 { 0%, 21.43% { opacity: 0; } 34.29%, 100% { opacity: 1; } }
-    .l3 { animation: reveal3 14s linear infinite; }
-    @keyframes reveal3 { 0%, 39.29% { opacity: 0; } 52.14%, 100% { opacity: 1; } }
-    .l4 { animation: reveal4 14s linear infinite; }
-    @keyframes reveal4 { 0%, 57.14% { opacity: 0; } 70.00%, 100% { opacity: 1; } }
+    @keyframes type0 {
+      0% { width: 0px; animation-timing-function: steps(46, end); }
+      13.889% { width: 414px; }
+      100% { width: 414px; }
+    }
+    @keyframes move0 {
+      0% { transform: translateX(0px); animation-timing-function: steps(46, end); }
+      13.889% { transform: translateX(414px); }
+      100% { transform: translateX(414px); }
+    }
+    @keyframes win0 {
+      0% { opacity: 1; }
+      22.212% { opacity: 1; }
+      22.222% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .cl0 { animation: type0 18s linear infinite; }
+    .m0 { animation: move0 18s linear infinite; }
+    .w0 { opacity: 0; animation: win0 18s linear infinite; }
+    @keyframes type1 {
+      0% { width: 0px; }
+      22.222% { width: 0px; animation-timing-function: steps(34, end); }
+      36.111% { width: 306px; }
+      100% { width: 306px; }
+    }
+    @keyframes move1 {
+      0% { transform: translateX(0px); }
+      22.222% { transform: translateX(0px); animation-timing-function: steps(34, end); }
+      36.111% { transform: translateX(306px); }
+      100% { transform: translateX(306px); }
+    }
+    @keyframes win1 {
+      0% { opacity: 0; }
+      22.212% { opacity: 0; }
+      22.222% { opacity: 1; }
+      44.434% { opacity: 1; }
+      44.444% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .cl1 { animation: type1 18s linear infinite; }
+    .m1 { animation: move1 18s linear infinite; }
+    .w1 { opacity: 0; animation: win1 18s linear infinite; }
+    @keyframes type2 {
+      0% { width: 0px; }
+      44.444% { width: 0px; animation-timing-function: steps(45, end); }
+      58.333% { width: 405px; }
+      100% { width: 405px; }
+    }
+    @keyframes move2 {
+      0% { transform: translateX(0px); }
+      44.444% { transform: translateX(0px); animation-timing-function: steps(45, end); }
+      58.333% { transform: translateX(405px); }
+      100% { transform: translateX(405px); }
+    }
+    @keyframes win2 {
+      0% { opacity: 0; }
+      44.434% { opacity: 0; }
+      44.444% { opacity: 1; }
+      66.657% { opacity: 1; }
+      66.667% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .cl2 { animation: type2 18s linear infinite; }
+    .m2 { animation: move2 18s linear infinite; }
+    .w2 { opacity: 0; animation: win2 18s linear infinite; }
+    @keyframes type3 {
+      0% { width: 0px; }
+      66.667% { width: 0px; animation-timing-function: steps(37, end); }
+      80.556% { width: 333px; }
+      100% { width: 333px; }
+    }
+    @keyframes move3 {
+      0% { transform: translateX(0px); }
+      66.667% { transform: translateX(0px); animation-timing-function: steps(37, end); }
+      80.556% { transform: translateX(333px); }
+      100% { transform: translateX(333px); }
+    }
+    @keyframes win3 {
+      0% { opacity: 0; }
+      66.657% { opacity: 0; }
+      66.667% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    .cl3 { animation: type3 18s linear infinite; }
+    .m3 { animation: move3 18s linear infinite; }
+    .w3 { opacity: 0; animation: win3 18s linear infinite; }
+    .blk { animation: blink 1.1s linear infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <g class="enter">
   <rect x="0" y="0" width="900" height="84" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
-  <text x="450" y="26" font-size="15" fill="#22D3EE" text-anchor="middle" class="l1">CachyOS + KDE Plasma + fish + Konsole + Neovim</text>
-  <text x="450" y="41" font-size="15" fill="#22D3EE" text-anchor="middle" class="l2">Full-Stack Web &amp; Desktop Developer</text>
-  <text x="450" y="56" font-size="15" fill="#22D3EE" text-anchor="middle" class="l3">Rust + Tauri | C++ + Qt6 | React + TypeScript</text>
-  <text x="450" y="71" font-size="15" fill="#22D3EE" text-anchor="middle" class="l4">Data &amp; AI — PostgreSQL · Python · RAG<tspan class="caret" fill="#22D3EE">█</tspan></text>
+  <defs>
+    <clipPath id="k0"><rect class="cl0" x="243" y="0" width="414" height="84" /></clipPath>
+    <clipPath id="k1"><rect class="cl1" x="297" y="0" width="306" height="84" /></clipPath>
+    <clipPath id="k2"><rect class="cl2" x="247.5" y="0" width="405" height="84" /></clipPath>
+    <clipPath id="k3"><rect class="cl3" x="283.5" y="0" width="333" height="84" /></clipPath>
+  </defs>
+  <text class="ln" x="243" y="26" font-size="15" fill="#22D3EE" textLength="414" lengthAdjust="spacing" clip-path="url(#k0)">CachyOS + KDE Plasma + fish + Konsole + Neovim</text>
+  <g class="w0"><g class="m0"><rect class="blk" x="243" y="14" width="9" height="15" fill="#22D3EE" /></g></g>
+  <text class="ln" x="297" y="41" font-size="15" fill="#E6EDF3" textLength="306" lengthAdjust="spacing" clip-path="url(#k1)">Full-Stack Web &amp; Desktop Developer</text>
+  <g class="w1"><g class="m1"><rect class="blk" x="297" y="29" width="9" height="15" fill="#22D3EE" /></g></g>
+  <text class="ln" x="247.5" y="56" font-size="15" fill="#22D3EE" textLength="405" lengthAdjust="spacing" clip-path="url(#k2)">Rust + Tauri | C++ + Qt6 | React + TypeScript</text>
+  <g class="w2"><g class="m2"><rect class="blk" x="247.5" y="44" width="9" height="15" fill="#22D3EE" /></g></g>
+  <text class="ln" x="283.5" y="71" font-size="15" fill="#3FB950" textLength="333" lengthAdjust="spacing" clip-path="url(#k3)">Data &amp; AI — PostgreSQL · Python · RAG</text>
+  <g class="w3"><g class="m3"><rect class="blk" x="283.5" y="59" width="9" height="15" fill="#22D3EE" /></g></g>
   </g>
 </svg>

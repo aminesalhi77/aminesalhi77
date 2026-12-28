@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Coding activity summary for aminesalhi77" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
   <style>
-    .enter { animation: enter 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .enter { animation: enter 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
     @keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
     .frame { animation: frame-glow 6s ease-in-out infinite; }
     @keyframes frame-glow { 0%, 100% { stroke: #21262D; } 50% { stroke: #1793D1; } }
+    .rise { animation: rise 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .r1 { animation-delay: 0.15s; }
+    .r2 { animation-delay: 0.3s; }
+    @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <g class="enter">
   <rect class="frame" x="0" y="0" width="900" height="220" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <g class="rise r0">
   <rect x="0" y="0" width="900" height="32" rx="8" fill="#161B22" />
   <rect x="0" y="24" width="900" height="8" fill="#161B22" />
   <circle cx="28" cy="16" r="6" fill="#30363D" />
@@ -18,13 +23,15 @@
   <text x="25" y="64" font-size="14" fill="#22D3EE" font-weight="bold">Coding activity · GitHub, last 12 months</text>
   <rect x="25" y="80" width="200" height="64" rx="8" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <text x="41" y="101" font-size="10" fill="#8B949E">CONTRIBUTIONS</text>
-  <text x="41" y="129" font-size="22" fill="#22D3EE" font-weight="bold">1,045</text>
+  <text x="41" y="129" font-size="22" fill="#22D3EE" font-weight="bold">1,048</text>
   <rect x="242" y="80" width="200" height="64" rx="8" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <text x="258" y="101" font-size="10" fill="#8B949E">COMMITS</text>
-  <text x="258" y="129" font-size="22" fill="#1793D1" font-weight="bold">819</text>
+  <text x="258" y="129" font-size="22" fill="#1793D1" font-weight="bold">821</text>
+  </g>
+  <g class="rise r1">
   <rect x="459" y="80" width="200" height="64" rx="8" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <text x="475" y="101" font-size="10" fill="#8B949E">PULL REQUESTS</text>
-  <text x="475" y="129" font-size="22" fill="#3FB950" font-weight="bold">217</text>
+  <text x="475" y="129" font-size="22" fill="#3FB950" font-weight="bold">218</text>
   <rect x="676" y="80" width="200" height="64" rx="8" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <text x="692" y="101" font-size="10" fill="#8B949E">ISSUES</text>
   <text x="692" y="129" font-size="22" fill="#A855F7" font-weight="bold">1</text>
@@ -36,6 +43,8 @@
   <circle cx="169.4" cy="171" r="4" fill="#3FB950" />
   <text x="178.4" y="175" font-size="11" fill="#E6EDF3">GDScript</text>
   <rect x="250.0" y="160" width="54.8" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  </g>
+  <g class="rise r2">
   <circle cx="261.0" cy="171" r="4" fill="#A855F7" />
   <text x="270.0" y="175" font-size="11" fill="#E6EDF3">HTML</text>
   <rect x="312.8" y="160" width="98.0" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
@@ -48,5 +57,6 @@
   <circle cx="485.40000000000003" cy="171" r="4" fill="#3FB950" />
   <text x="494.40000000000003" y="175" font-size="11" fill="#E6EDF3">Python</text>
   <text x="25" y="204" font-size="12" fill="#8B949E">Environment: CachyOS (Arch-based) · KDE Plasma · fish · Konsole · Neovim</text>
+  </g>
   </g>
 </svg>
