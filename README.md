@@ -1,107 +1,178 @@
-# 💫 About Me:
-- 👨🏻‍💻 Currently a research master's student in Intelligent Information Systems at **ISIGK**
-- 🎓 Business Intelligence Student at **ISIGK**
-- 🔭 Working on full-stack web applications and data automation projects
-- 🖥️ Building **cross-platform desktop apps** with Tauri + Rust and **native Qt6 + C++**
-- 🌱 Currently learning RAG & AI Automation
-- 💬 Ask me about Full-Stack Web Dev, Data Science, or Linux
-- ⚡ Fun fact: I use Arch Linux / CachyOS btw
-
----
-
-## 🌐 Portfolio
-
 <div align="center">
-
-###  [aminesalhi77.github.io/Portfolio](https://aminesalhi77.github.io/Portfolio/)
-
-**My personal portfolio -
-Built with plain HTML, CSS, and vanilla JavaScript.**
-
+  <img src="./assets/hero.svg" alt="Arch Linux terminal hero for aminesalhi77" width="900" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=CachyOS+%28Arch-based%29;Hyprland+%28Wayland%29;TypeScript+%2F+React+%2F+Node.js;Rust+%2F+Tauri&font=Fira+Code&center=true&width=440&height=45&color=22D3EE&vCenter=true&pause=1000&size=22" alt="Terminal typing profile introduction" />
+  <img src="https://komarev.com/ghpvc/?username=aminesalhi77&color=22D3EE&style=flat-square&labelColor=161B22&label=Profile+views" alt="GitHub profile views badge" />
 </div>
 
----
-
-## 📬 Socials:
-
 <div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=firefox&logoColor=black)](https://aminesalhi77.github.io/Portfolio/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salhiamine870@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-amine-salhi-937698302)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mohameed_aminee22)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1LpuTzDEmq/)
-
+  <!-- TODO: confirm portfolio URL -->
+  <span>Portfolio: &lt;fill in&gt;</span>
+  <a href="mailto:salhiamine870@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/mohamed-amine-salhi-937698302">LinkedIn</a>
+  <a href="https://www.instagram.com/mohameed_aminee22">Instagram</a>
+  <a href="https://www.facebook.com/share/1LpuTzDEmq/">Facebook</a>
 </div>
 
----
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
-## 💻 Tech Stack:
+<img src="./assets/fastfetch.svg" alt="Fastfetch CachyOS workstation and development stack card" width="900" />
 
-### Frontend & Backend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
-### Desktop
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+<img src="./assets/prompt-skills.svg" alt="Terminal prompt for cat ~/skills.conf" width="900" />
 
-### Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+<img src="./assets/btop-skills.svg" alt="Illustrative btop skills load and sparklines" width="900" />
 
----
-
-## 📁 Featured Projects
+```text
+~/dev
+├── web/
+│   ├── ts · react · node.js · php
+│   └── portfolio · studyhub
+├── desktop/
+│   ├── rust · tauri · c++ · qt6
+│   └── void_player · system-whisperer
+├── data-ai/
+│   └── postgresql · mysql · python · rag · automation
+├── system/
+│   └── cachyos · hyprland · zsh · kitty · neovim
+└── private/
+    └── bk-prod
+```
 
 <div align="center">
-
-<a href="https://github.com/aminesalhi77/VOID_Player">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=VOID_Player&theme=dark&show_owner=false" width="380"/>
-</a>
-<a href="https://github.com/aminesalhi77/system-whisperer">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=system-whisperer&theme=dark&show_owner=false" width="380"/>
-</a>
-
+  <!-- skillicons.dev supports theme=dark or theme=light; custom colors are not supported. -->
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,php,rust,tauri,cpp,qt,postgres,mysql,py,linux,arch,neovim,git,github&theme=dark" alt="Development skill icons in dark theme" />
 </div>
 
-<br />
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
 
-| 📁 Project | 📝 Description | 🛠️ Tech Stack | 🔗 Link |
-| :--- | :--- | :--- | :--- |
-| **VOID** | Native Qt6 music player with a neon aesthetic — library scanner, categories, live search, reactive visualizer | `C++`, `Qt6`, `QML`, `TagLib` | [View Repo](https://github.com/aminesalhi77/VOID_Player) |
-| **System Whisperer** | Cross-platform desktop system monitor — explains CPU, RAM & disk in plain English | `Rust`, `Tauri`, `JavaScript` | [View Repo](https://github.com/aminesalhi77/system-whisperer) |
-| **BK-Prod** | Real-time production traceability web application — in production at a construction company | `TypeScript`, `React`, `Node.js`, `PostgreSQL` | [View Repo](https://github.com/aminesalhi77/BK-Prod) |
-| **StudyHub** | Web application extranet simulator | `PHP`, `JS`, `MySQL` | [View Repo](https://github.com/aminesalhi77/StudyHub) |
-| **Portfolio** | Personal portfolio — dark mode, neon, animated space background | `HTML`, `CSS`, `JavaScript` | [View Live](https://aminesalhi77.github.io/Portfolio/) |
+<img src="./assets/prompt-projects.svg" alt="Terminal prompt for ls -la ~/projects" width="900" />
 
----
-
-## 📊 GitHub Stats:
+### Public Repositories
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=aminesalhi77&theme=dark&hide_border=true" alt="Streak Stats" />
-
+  <a href="https://github.com/aminesalhi77/Portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=Portfolio&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="Portfolio repository pin card" />
+  </a>
+  <a href="https://github.com/aminesalhi77/StudyHub">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=StudyHub&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="StudyHub repository pin card" />
+  </a>
 </div>
-
----
-
-## 🏆 GitHub Trophies:
 
 <div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=aminesalhi77&theme=darkhub&no-frame=true&no-background=true)
-
+  <a href="https://github.com/aminesalhi77/Deck-of-doom">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=Deck-of-doom&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="Deck-of-doom repository pin card" />
+  </a>
+  <a href="https://github.com/aminesalhi77/Nemsis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=Nemsis&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="Nemsis repository pin card" />
+  </a>
 </div>
 
----
+<div align="center">
+  <a href="https://github.com/aminesalhi77/black_deck_re">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aminesalhi77&repo=black_deck_re&theme=dark&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="black_deck_re repository pin card" />
+  </a>
+</div>
+
+### Private / External Projects
+
+<!-- TODO: confirm project descriptions -->
+
+| Project | Description | Stack | Status |
+|---|---|---|---|
+| VOID_Player | &lt;fill in&gt; | &lt;fill in&gt; | private |
+| System Whisperer | &lt;fill in&gt; | &lt;fill in&gt; | private |
+| BK-Prod | &lt;fill in&gt; | &lt;fill in&gt; | private |
+
+<details>
+  <summary>Full Project Archive</summary>
+
+<!-- TODO: confirm project descriptions -->
+
+| Repository | Language | Visibility | Description |
+|---|---|---|---|
+| Portfolio | HTML | Public | &lt;fill in&gt; |
+| StudyHub | PHP | Public | &lt;fill in&gt; |
+| Deck-of-doom | JavaScript | Public | &lt;fill in&gt; |
+| Nemsis | GDScript | Public | &lt;fill in&gt; |
+| black_deck_re | C# | Public | &lt;fill in&gt; |
+| BlueToolkit | Fork | Public (Fork) | &lt;fill in&gt; |
+| VOID_Player | &lt;fill in&gt; | Private | &lt;fill in&gt; |
+| System Whisperer | &lt;fill in&gt; | Private | &lt;fill in&gt; |
+| BK-Prod | &lt;fill in&gt; | Private | &lt;fill in&gt; |
+
+</details>
+
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
+
+<img src="./assets/prompt-waka.svg" alt="Terminal prompt for wakatime --stats" width="900" />
+
+<!--START_SECTION:waka-->
+
+<!--END_SECTION:waka-->
+
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
+
+### GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aminesalhi77&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D" alt="GitHub statistics card" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminesalhi77&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D&layout=compact" alt="Top programming languages card" />
+  <img src="./assets/metrics.svg" alt="GitHub metrics SVG" width="900" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=aminesalhi77&background=0D1117&border=21262D&ring=22D3EE&fire=A855F7&currStreakLabel=22D3EE&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak card" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aminesalhi77&bg_color=0D1117&title_color=22D3EE&icon_color=1793D1&text_color=E6EDF3&border_color=21262D&color=22D3EE&line=1793D1&point=A855F7&area=true&hide_border=true" alt="GitHub activity graph" />
+</div>
+
+<div align="center">
+  <!-- github-profile-trophy does not support custom colors; darkhub is the closest GitHub dark theme. -->
+  <img src="https://github-profile-trophy.vercel.app/?username=aminesalhi77&theme=darkhub&no-frame=true&no-background=true" alt="GitHub profile trophy cards" />
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aminesalhi77/aminesalhi77/output/dist/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aminesalhi77/aminesalhi77/output/dist/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/aminesalhi77/aminesalhi77/output/dist/snake.svg" alt="GitHub contribution snake animation" />
+</picture>
+
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
+
+<details>
+  <summary>Linux & Dev Setup</summary>
+
+  <ul>
+    <li>OS: CachyOS (Arch-based)</li>
+    <li>WM: Hyprland (Wayland)</li>
+    <li>Shell: zsh</li>
+    <li>Terminal: kitty</li>
+    <li>Editor: Neovim</li>
+    <!-- TODO: confirm affiliation -->
+    <li>Affiliation: &lt;fill in&gt;</li>
+    <!-- TODO: confirm GitHub join date -->
+    <li>GitHub join date: &lt;fill in&gt;</li>
+    <!-- TODO: confirm status line -->
+    <li>Status: &lt;fill in&gt;</li>
+    <!-- TODO: confirm desktop screenshot -->
+    <li>Desktop screenshot: &lt;fill in&gt;</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Research & Learning Roadmap</summary>
+
+Stack: TypeScript, React, Node.js, PHP, Rust, Tauri, C++, Qt6
+
+Data/AI: PostgreSQL, MySQL, Python, RAG, Automation
+
+<!-- TODO: confirm roadmap items -->
+Roadmap: &lt;fill in&gt;
+
+</details>
+
+<img src="./assets/divider.svg" alt="Arch blue, neon cyan, and purple section divider" width="900" />
+
+<div align="center">
+  <img src="./assets/waybar-footer.svg" alt="Waybar workspace and online status footer" width="900" />
+</div>

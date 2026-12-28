@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="Terminal prompt: ls -la ~/projects" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+  <rect x="0" y="1" width="900" height="38" rx="8" fill="#161B22" stroke="#21262D" stroke-width="1" />
+  <rect x="1" y="1" width="4" height="38" rx="2" fill="#1793D1" />
+  <text x="20" y="25" font-size="14" xml:space="preserve">
+    <tspan fill="#1793D1" font-weight="bold">amine@cachyos</tspan>
+    <tspan fill="#8B949E">:</tspan>
+    <tspan fill="#A855F7" font-weight="bold">~</tspan>
+    <tspan fill="#22D3EE" font-weight="bold"> $ </tspan>
+    <tspan fill="#E6EDF3">ls -la ~/projects</tspan>
+  </text>
+</svg>
