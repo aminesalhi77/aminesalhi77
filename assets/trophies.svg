@@ -22,7 +22,7 @@
   <ellipse cx="495" cy="107" rx="6" ry="14" fill="none" stroke="#3FB950" stroke-width="1.2" />
   <line x1="481" y1="107" x2="509" y2="107" stroke="#3FB950" stroke-width="1.2" />
   <text x="527" y="102" font-size="13" font-weight="bold" fill="#E6EDF3">Polyglot</text>
-  <text x="527" y="126" font-size="16" font-weight="bold" fill="#3FB950">6 languages</text>
+  <text x="527" y="126" font-size="16" font-weight="bold" fill="#3FB950">5 languages</text>
   <rect x="685" y="64" width="200" height="86" rx="8" fill="#161B22" stroke="#21262D" />
   <circle cx="705" cy="95" r="3.4" fill="none" stroke="#A855F7" stroke-width="1.6" />
   <circle cx="725" cy="95" r="3.4" fill="none" stroke="#A855F7" stroke-width="1.6" />
