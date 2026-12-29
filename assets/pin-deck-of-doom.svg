@@ -28,7 +28,7 @@
   <circle cx="24" cy="112" r="4.5" fill="#22D3EE" />
   <text x="34" y="116" font-size="12" fill="#8B949E">JavaScript</text>
   <polygon points="156.00,106.50 157.49,109.95 161.23,110.30 158.41,112.78 159.23,116.45 156.00,114.53 152.77,116.45 153.59,112.78 150.77,110.30 154.51,109.95" fill="none" stroke="#1793D1" stroke-width="1.2" stroke-linejoin="round" />
-  <text x="166" y="116" font-size="12" fill="#8B949E">1</text>
+  <text x="166" y="116" font-size="12" fill="#8B949E">2</text>
   </g>
   <g class="rise r2">
   <circle cx="216.5" cy="107.5" r="1.9" fill="none" stroke="#1793D1" stroke-width="1.2" />
