@@ -18,7 +18,7 @@
   <line x1="25" y1="48" x2="470" y2="48" stroke="#21262D" stroke-width="1" />
   <polygon points="40.00,70.50 41.49,73.95 45.23,74.30 42.41,76.78 43.23,80.45 40.00,78.53 36.77,80.45 37.59,76.78 34.77,74.30 38.51,73.95" fill="none" stroke="#1793D1" stroke-width="1.2" stroke-linejoin="round" />
   <text x="56" y="80" font-size="13" fill="#E6EDF3">Total stars</text>
-  <text x="300" y="80" font-size="13" fill="#1793D1" font-weight="bold" text-anchor="end">27</text>
+  <text x="300" y="80" font-size="13" fill="#1793D1" font-weight="bold" text-anchor="end">29</text>
   <circle cx="36.5" cy="93.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
   <circle cx="43.5" cy="93.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
   <circle cx="40" cy="102.5" r="1.9" fill="none" stroke="#22D3EE" stroke-width="1.2" />
