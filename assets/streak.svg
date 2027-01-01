@@ -19,7 +19,7 @@
   <rect x="25" y="66" width="270" height="92" rx="8" fill="#161B22" stroke="#21262D" stroke-width="1" />
   <rect x="26" y="78" width="3" height="68" rx="1.5" fill="#22D3EE" />
   <text x="45" y="92" font-size="11" fill="#8B949E">Total contributions</text>
-  <text x="45" y="130" font-size="24" fill="#22D3EE" font-weight="bold">1,401</text>
+  <text x="45" y="130" font-size="24" fill="#22D3EE" font-weight="bold">1,429</text>
   </g>
   <g class="rise r1">
   <text x="45" y="148" font-size="11" fill="#8B949E">last 12 months</text>
